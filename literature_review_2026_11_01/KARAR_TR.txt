@@ -1,0 +1,35 @@
+LİTERATÜR VE DEVAM KARARI — 1 KASIM 2026
+NİHAİ KARAR: NO-GO — mevcut proje dalında yeni deney başlatılmayacak.
+
+Karar
+Bu turda yeni deneyi haklı çıkaracak düzeyde özgün ve ayrıştırıcı bir hipotez kurulamadı. Mevcut “dönüşüm etiketiyle gözetilen bağımsız uzman bankası” dalında yeni eğitim, veri kümesi taraması veya hiperparametre araması başlatmama kararı verdim. Tamamlanan pilot araştırma kaydı olarak korunur. Bu, bu fikir çevresinde hiçbir özgün araştırma yapılamayacağının ispatı değildir; eldeki adaylar ve hedefli tarama temelinde bir yatırım kararıdır.
+
+En iyi aday ve neden henüz yeterli değil
+“Görüntüler ve sınıf etiketleri sabitken dönüşüm geçmişinin çıkarılabilirliği azaltıldığında, etiketle gözetilen yönlendirmenin güçlü ortak/koşullu modele göre avantajı azalır.”
+Bu aday sınanabilir. Net poz t, gizli başlangıç pozu h ve tarihsel işlem a=t-h ile x=R_t z aynı tutulabilir. Ancak tek-örnek düzeyinde seçilen belirsizlik kanalı simetrik yardımcı etiket gürültüsüne indirgenir. Aynı h bütün görünümlerde paylaşılırsa ortak dağılım iid gürültüden farklıdır; bunu yok saymadık.
+Eksik olan, bu ortak bağımlılığın sıradan etiket gürültüsü, pooling, eşdeğişkenlik önyargısı veya optimizasyon açıklamalarından farklı hangi yönlü görev-performansı etkileşimini üreteceğidir. Henüz böyle bir öngörü kurulmadı. İyi kontrol olmadan “gürültü arttıkça fayda düştü” sonucu katkıyı ayırt etmez. Feng2019 ve Patrini2017 gürültü tarafında; Kaba2023 ve Kim2023 kanonikleştirme tarafında yakın öncüllerdir. Lawrence2026 dağılımsal simetriyi inceler, bizim sabit P(X,Y) kontrastını aynen kapatmaz. Aynı karşılaştırmayı bulamamış olmamız da tek başına özgünlük kanıtı değildir.
+Son çapraz turda en güçlü daraltma, orbit-coherent/iid bozulma × serbest/eşdeğişken yönlendirici etkileşimi oldu. Ancak aynı tek-görünüm marjinalleri aynı toplam yardımcı gözetim bilgisini sağlamaz: uygun, tam uniform olmayan gürültü rejiminde bağımsız hatalar görünümler birleştirilerek azaltılabilir, ortak referans hatası aynı biçimde giderilemez. Ayrıca yardımcı etiketi daha iyi uydurmak sınıf görevinde daha iyi olmak değildir. Sabit parametrelerde beklenen yardımcı CE/raw gradient eşitliği, clipping/Adam ve gradient korelasyonları yüzünden eğitim sonuçlarının eşitliği de değildir. Bu farklı açıklamalardan en az ikisini farklı yönlü sonuçlarla ayıran kontrast bulunamadı; ret gerekçesinin en somut noktası budur.
+
+Diğer adaylar
+1. Tersinmez bozulma / shared+adapter karşılaştırması: potansiyel soru kapasite ile gradient interference ayrımıdır. Fakat bozulma yönünü değiştirirken sınıf bilgisinin sabitliği kurulmadı; FiLM ve düşük-rank adapter kısıtları karıştırılmamalı. MoCE-IR2025 ve CoRE-UIR2026 zaten ortak ve bozulmaya özgü uzmanları birlikte kullanır. Sadece rotasyonu blur ile değiştirmek yeterli ayrışma sağlamıyor. Buna karşılık paylaşımın her bankaya üstün olduğu veya bütçe eşlemesinin evrensel olarak imkânsız olduğu iddiasını reddettik.
+2. Belirsiz örneklere daha fazla test görünümü: yönlü, gerçek maliyetle sınanabilir bir verimlilik sorusu. Learning Loss for Test-Time Augmentation2020 ve Lin–Levie Adaptive Canonicalization2025/2026 çok yakın. Yeni selector veya mevcut yöntemlerin kaçırdığı gerekçeli durum önerilmedi. Selector ve eğitim hedeflerini üretme maliyeti bedelsiz sayılamaz.
+3. Stabilizer / etiketi değiştiren dönüşümler: yanlış invariance dayatılan kontrolü yenmek yeni katkı değildir. Dym ve olasılıksal simetri kırılması sonuçları kendi varsayımlarıyla kullanılmalı. Pilot Cwide garantili equivariant gate değildir; bağlı dalların özdeşliği S'ye karşı genel risk sıralaması vermez.
+
+Fikrin kalan güçlü tarafları
+Bilinen dönüşüm faktörü ucuz, denetlenebilir müdahale kurmaya elverişli. Küçük C4 tam ortalaması güçlü ve hesaplanabilir bir kontrol sağlar. Mevcut pilot; denetimin aynı reçeteli U'ya yardım ettiğini, buna rağmen bağımsız bankanın güçlü bağlı kontrolü geçmediğini tekrar üretilebilir biçimde kaydetti. Bu, hatalı büyük iddiaya yatırım yapmadan öğrenilmiş yararlı bir negatif sonuçtur.
+Zayıf tarafı: dönüşüm etiketinin tahmin edilebilirliği, routing'in faydası ve bağımsız uzmanların gerekliliği farklı iddialardır. Mevcut öneriler bu ayrımı yeni bir mekanizma testiyle tamamlayamadı. Genel supervised routing DESIRE-ME'de; invariant/equivariant uzman paylaşımı STAR'da da önceden bulunmaktadır, fakat bunlar pilotun birebir aynısı olarak sunulmuyor.
+
+Üç modelin tartışmasının niteliği
+Gerçek Claude Chat Fable 5.1 Extra, Antigravity Gemini 4 Argon High ve ChatGPT Pro kullanıldı; burada taklit model yanıtı veya iç sub-agent ikamesi yoktur. Bağımsız adaylardan sonra görüşler karşılıklı iletildi, kaynaklı itirazlar yapıldı. Fable'ın web erişimi yoktu; bu sınır açıkça kaydedildi ve doğrulanmış kaynak pasajları kendisine verildi. Antigravity arama/indeksli pasaj kullandı; Pro seçili tam metin okuması bildirdi. Koordinatör karar için önemli kaynakları ayrıca doğruladı.
+Ret yönündeki iddialar da eleştirildi. Cwide=Kim, Bayes probability karışımı=pilot logit karışımı, FiLM'in evrensel üstünlüğü, Cwide>=S grup teoremi ve genel bütçe imkânsızlığı kabul edilmedi. Model oybirliği bilimsel kanıt yerine kullanılmadı.
+Üçünün nihai pozisyonu NO-GO. Pro, yeni yöntem/teorem bulunmamasını tek başına ret gerekçesi yapmaktan vazgeçip kontrollü mekanizma ayrımının henüz tanımlanmamasını esas aldı. Fable ve Antigravity'nin bankanın mutlaka kazanmasını veya negatif gradient cosine görülmesini yeniden açma şartı yapan daha dar önerileri koordinatör tarafından zorunlu koşul olarak kabul edilmedi.
+
+Somut yeniden açma koşulu
+Eğitim başlatmadan önce tek sayfalık bir protokol; net müdahaleyi, sabit tutulan bilgi/veri/maliyetleri, en yakın çalışmanın tam olarak çözmediği parçayı, adlandırılmış rakip açıklamaların farklı öngörülerini ve bunları ayıracak güçlü kontrolü yazabilmeli. Öngörü yönlü ve yanlışlanabilir olmalı; etki eşiği/belirsizlik/stop kuralı o göreve göre önceden belirlenmeli. Bankanın kazanması şart değildir. Sırf yeni veri, daha çok tohum, etiket gürültüsü sweep'i veya negatif gradient cosine görmek bu koşulu tek başına karşılamaz. Bugün bu koşul sağlanmadığı için yeni deney protokolü açılmadı.
+
+Kayıtlar ve kapsam
+SOURCE_LEDGER.txt: 27 birincil kaynak kaydı, URL ve okuma derinliği; hepsi tam metin okunmuş gibi sunulmuyor. Hedefli tarama, sistematik derleme/özgünlük ispatı değil.
+CANDIDATES_TR.txt: dört adayın yönlü öngörüsü, güçlü kontrolleri, yanlışlayıcısı ve eksikleri.
+ANALYTIC_CHECKS.txt: sabit P(X,Y) kurulumu, probability/logit ayrımı, marjinal/joint gürültü ve teorem kapsamı.
+DEBATE_RECORD.txt: gerçek oturum bağlantıları, görüşler, karşı itirazlar ve Pro kontrol saatleri.
+Önceki pilotun sonuç kararı proje kökündeki SONUC_VE_KARAR_TR.txt ve results/scientific_v1 içinde korunmaktadır. Bu turda yeni bilimsel koşu yapılmadı.

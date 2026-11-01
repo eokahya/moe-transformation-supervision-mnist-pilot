@@ -1,0 +1,34 @@
+Değerlendirilen adaylar — hiçbirinin deneyi başlatılmadı
+Bu dosya onaylanmış deney protokolü veya başarı eşiği değildir. Nihai yatırım kararı dört aday için de NO-GO; gerekçeler KARAR_TR.txt içindedir.
+
+A. Geçmiş etiketi çıkarılabilirliği (proje ile en doğrudan bağlantılı aday)
+Soru: Görüntü-sınıf dağılımı aynı kalırken uygulanmış dönüşümün tarihsel etiketi daha az çıkarılabilir olursa, aynı bağlı ortak ağda gate CE ile eğitim, görev kaybıyla/eşdeğişkenlik kısıtıyla gate eğitimine göre daha mı az verimlidir?
+Yönlü aday: artan etiket belirsizliği, eşlenmiş mimaride CE kolunun görev eğitimi koluna göre sınıflandırma farkını düşürür. Bu otomatik bir sonuç değildir; doğru posteriorla olasılık karışımı hâlâ Bayes sınıflandırıcısı olabilir.
+Temiz müdahale: ANALYTIC_CHECKS.txt §1'deki x=R_t z ve a=t-h kurulumu. q_eta değişir; gerçekleşen x,y örnekleri sabit tutulabilir. Asıl hedef y'ye gürültü eklenmez. Orijinal kimliklerin bütün görünümleri aynı veri bölümünde kalmalıdır.
+Güçlü kontrol: aynı h, aynı pooling, aynı veri/hesap bütçesi; CE/görev/equivariant gate; ayrıca ucuz uniform C4 ortalaması, matched aux head ve eşdeğer gürültülü etiket kontrolü. Logit/probability havuzlaması ayrı faktör olmalı; farkını history etkisi diye adlandırmamalı.
+Yanlışlayıcı: öngörülen etkileşim yok, ters yönde veya yalnız pooling/etiket gürültüsü değişimiyle açıklanıyor. Aynı mekanizmaya rakip iki açıklama ve bunları ayıracak nicel aralık henüz belirlenmedi.
+En yakın: Feng2019, Kaba2023, Kim2023, Mondal2023, Lawrence2026. Hiçbirinin bu aynı-distribution MoE kontrastını birebir yaptığı doğrulanmadı. Fakat 'belirsiz auxiliary label zarar verebilir' düzeyindeki sonuç yeni değil. 25% gate sınırı basit bilgi hesabı, proje katkısı değil.
+
+B. Tersinmez bozulmalarda paylaşım ile tam banka arasında kapasite/optimizasyon farkı
+Soru: yönlü bilgi silen bozulmaların geometrisi, ortak gövde + adapter ile ayrı bankanın performans farkını önceden kestirebilir mi?
+Yönlü aday: bozulma alt-uzayları daha ayrıştıkça ortak parametrelerde gradient interference artar ve bağımsız bankanın göreli faydası yükselir. Rank kapasitesi ve optimizasyon etkisi birbirinden ayrılmalıdır.
+Sorun: alt-uzay açısını değiştirmek genel olarak P(X,Y)'yi ve sınıf bilgisi kaybını değiştirir; sabit dağılım otomatik değildir. Yalnız düşük-rank kontrolü bilerek yetersiz bırakmak sonucu tasarımla belirleyebilir. FiLM affine modulation ile rank-r weight adapter aynı hipotez sınıfı değildir.
+Güçlü kontrol: açıkça tanımlanmış ortak/özel işlev sınıfları, hem parametre hem hesap bütçesi için ayrı adil karşılaştırmalar, yüksek-rank kontrol, gradient müdahalesi, aynı gözlenen faktör bilgisi. Bütün bütçeleri tek çiftte kusursuz eşleme zorunlu şart değildir; mevcut durumda somut mimari ve ayırt edici öngörü yoktur.
+Yanlışlayıcı: kapasite yeterli kontrol altında bozulma açısı × mimari etkileşimi yok veya shared ağ aynı/iyi. Etki büyüklüğü yeni görev için gerekçelendirilmedi; eski pilotun +1 puanı kabul edilmiş yeni eşik değildir.
+En yakın: residual adapters2017, FiLM2018, Deep Scale-spaces2019, MoCE-IR2025, DFPIR2025, CoRE-UIR2026. Bunlar her olası etkileşimi kapatmaz. Yalnız rotasyonu blur'a değiştirmek mevcut çalışmalardan ayrılan katkı değildir.
+
+C. Etiketi değiştiren dönüşümler ve stabilizer belirsizliği
+Soru: değişmez olmayan hedef veya çok anlamlı yönelim karşısında ayrı uzmanlar gerekir mi?
+Temel ret: değişmez olmayan hedefe yanlış invariance dayatmak bir kontrol hatası olabilir. Gerçek stabilizer durumunda ters dönüştürülmüş bazı girdilerin aynı olması tied dalların eşitliğini gösterir, bankaya karşı performans teoremi vermez. Pilot gate'i de garantili equivariant değildir; Cwide'ı koşulsuz invariant ilan edip başarısızlığı zorunlu saymak doğru olmaz.
+Güçlü kontrol: doğru output representation, olasılıksal simetrizasyon/robust frames, uniform averaging yalnız gerçekten invariant görevde, faktör-koşullu ortak model.
+En yakın: Kaba2023/2024, Kim2023, Dym2024, Lawrence2025, Lawrence2026. Salt ambiguity/stabilizer veya yanlış invariance örneği yeni deney yatırımı için yeterli değil.
+
+D. Belirsizliğe göre test zamanı görünüm sayısı tahsisi (Pro'nun ikinci adayı)
+Soru/öngörü: aynı eğitim verisi/model bilgisi altında belirsiz örneklere daha fazla dönüşüm görünümü ayırmak, aynı ortalama gerçek hesap bütçesinde sabit görünüm sayısından daha az hata verir.
+Örnek tahsis: örneklerin üçte birinde dört, kalanında bir görünüm = ortalama iki classifier geçişi. Selector'ın ve onu eğiten hedeflerin üretim maliyeti ayrıca hesaba katılır; önce bütün görünümlerin çıktısını bedelsiz görmek yok.
+Güçlü kontrol: sabit k ve random tahsis, Learning Loss for TTA seçicisi, adaptive canonicalization, ortak/faktör-koşullu model; gerçek M2 gecikme/parametre/hafıza hesapları ayrı raporlanmalı. Bütçe ve görüntü aynı, yalnız tahsis politikası değişir.
+Yanlışlayıcı: önceden seçilmiş bütçede üstünlük yok; selector maliyeti dahilken kazanç kayboluyor. Yeni bir selector veya mevcut selector'ların kaçırdığı gerekçeli bir rejim henüz gösterilmedi.
+En yakın: Kim2023, Learning Loss for Test-Time Augmentation2020, Lin–Levie2025/2026. Kesin aynı maliyet tablosunu bulamamış olmak özgün katkıyı doğrulamaz. Pro bağımsız ilk kararında bu adayı da deney öncesi reddetti.
+
+GENEL KARAR İLKESİ
+Özgünlük yalnız yeni yöntem adı değildir. Farklı bir kontrollü mekanizma testi de değerli olabilir; teorik ispat şart değildir. Adayların reddi 'bütün olası sonuçlar zaten biliniyor' veya 'bağımsız banka asla kazanamaz' şeklinde okunmamalıdır. Nihai yatırım kararı üçlü çapraz tur sonunda KARAR_TR.txt dosyasında kaydedildi.

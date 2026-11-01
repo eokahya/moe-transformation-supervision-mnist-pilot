@@ -1,0 +1,21 @@
+Claude Chat Fable 5.1 Extra — actual post-results review and coordinator challenge
+Coordinator summary, not a verbatim transcript. Results supplied after the complete frozen pilot; no model opinion changed the experiment or its thresholds.
+
+Initial result review confirms NO_SUPPORT_FOR_BANK. Correctly notes that the bootstrap is conditional on three fitted models and cannot establish population-of-seeds superiority of Cwide.
+Withdraws its earlier arbitrary normalized wrong-route specialization threshold. U has low mapped rotation accuracy but a large derangement cost, demonstrating that the proposed index would not identify transformation specialization.
+Preserves the narrow positive supervision effect and the failure to beat the strongest control. Recommends a literature gate before further experiments.
+
+The coordinator challenged overstatements rather than treating agreement as verification:
+- Csmall proximity is not equivalence and does not prove extra parameters bought nothing.
+- Global clipping is a downstream consequence of the single auxiliary-loss intervention, not an additional intervention. Equal clipping settings do not imply equal effects across architectures.
+- Poorer U accuracy than a CNN does not make U an illegitimate counterfactual.
+- Similar derangement drops do not prove S experts are rotated copies of one h.
+- One MNIST C4 recipe cannot decide all invertible groups or all regimes. More seeds/HPO might change numbers; declining that investment is a decision, not an impossibility theorem.
+- Similar hard/soft gains weaken the evaluation-only mismatch account, not optimization/collapse explanations. Per-seed U usage is imbalanced, with one nearly unused channel in seed29.
+- A continuous-canonicalization obstruction must not be equated with noninvertible corruptions without reading the relevant sources.
+
+Fable explicitly retracted the first five overclaims, accepted the counterfactual/mechanism distinction and retained optimization explanations as open. Its wording about mismatch contained an ambiguous phrase; the coordinator adopts only the precise evaluation-only interpretation supported by the data. It also demoted the Dym connection to a literature question rather than an established fact.
+Final defended investment position: no extra seeds, HPO or routine dataset repetition to rescue the bank claim on this test bed today. First read the finite-group canonicalization/probabilistic-symmetrization and factor-conditioned-model literature. Any new factor experiment needs a specific gap and a new preregistered question; its stopping rule applies only to that factor, not universally.
+Remaining caution: only the comparable-width Csmall tied family has the discussed containment relation to the independent bank; the parameter-matched Cwide architecture has a different hidden head. Do not turn the containment argument into a performance theorem for Cwide.
+
+Final cross-results reply, after receiving the actual Pro and Antigravity positions: explicitly accepted the Csmall-only containment correction and clarified that the ambiguous mismatch phrase was a typo. It supports NO_SUPPORT, no additional scientific training now, and a two-exit novelty gate (close this branch, or define one new preregistered experiment). Its retained addition is to define what counts as a novel prediction before the targeted literature review, preventing a gate that can always be opened by motivated reading. Factor-conditioned shared-model baselines must be considered for any noninvertible-factor proposal.

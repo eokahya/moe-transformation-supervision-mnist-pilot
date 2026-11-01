@@ -1,0 +1,159 @@
+Hedefli literatür taraması — 1 Kasım 2026
+
+Amaç: tamamlanan MNIST/C4 pilotundan sonra yeni deney yatırımı haklı mı?
+Bu kayıt sistematik/kapsamlı tarama veya özgünlük ispatı değildir. Birincil kaynaklar kullanıldı. “Tam metin, seçili bölümler” tüm makalenin/proofların denetlendiği anlamına gelmez. Arama motorunun yayıncıdan getirdiği pasaj ile doğrudan tam metin erişimi ayrı belirtildi. Bulgular eğitim sonucu değildir.
+
+ARAMA EKSENLERİ
+Öğrenilmiş kanonikleştirme; probabilistic symmetrization; stabilizer/weighted frames/continuous canonicalization; transformation-history identifiability ve rotation-label ambiguity; supervised/semantic routing; non-invertible degradation, common/residual experts; FiLM/adapters; güncel 2025–2026 MoE çalışmaları.
+Örnek sorgular: "canonicalization ambiguity supervision rotation labels"; "rotation prediction ambiguous images Feng CVPR 2019"; "auxiliary label noise mixture of experts routing"; "supervised routing mixture of experts"; "mixture experts degradation classification FiLM 2025 2026". Başlangıç kaynaklarının yöntemleri ve ilgili kaynakları izlenerek genişletildi. Bellekten gelen model atıfları tek başına kanıt sayılmadı.
+
+01 — Kaba et al., Equivariance with Learned Canonicalization Functions, ICML 2023.
+https://proceedings.mlr.press/v202/kaba23a.html
+https://proceedings.mlr.press/v202/kaba23a/kaba23a.pdf
+Okuma: tam PDF, kanonikleştirme koşulları ve Appendix A seçili pasajlar.
+Grup etkisi altında öğrenilmiş kanonikleştirici, mevcut ağın önüne yerleşir. Stabilizer varsa grup elemanı seçicisi için relaxed equivariance gerekir; invariant çıktı özel durumunda relaxed invariance standart invariance ile çakışır. Bilinen ters dönüş ve ağırlık paylaşımı yeni değildir. Makale, bizim üç tohumlu Cwide sonucumuzun bütün gruplara genellenmesini veya her bağımsız bankanın gereksizliğini kanıtlamaz.
+
+02 — Kim et al., Learning Probabilistic Symmetrization for Architecture Agnostic Equivariance, 2023 arXiv kaydı.
+https://arxiv.org/abs/2306.02866
+https://arxiv.org/html/2306.02866v3
+Okuma: tam HTML, §2 yöntem/teoremler ve Appendix A.4.5.
+Ortak ağ, ters dönüştürülmüş girdiler üzerinde equivariant koşullu dağılımla ortalanır; gerekli koşullar altında equivariance ve universality. Uniform grup ortalaması da temel alternatiftir. Öğrenilmiş dağılımın gerekçeleri optimizasyon/örnekleme verimidir. Pilot Cwide yalnız sıradan MLP gate + CE kullandığından bu yöntemin birebir uygulaması veya teorik garantili hali değildir.
+
+03 — Dym, Lawrence, Siegel, Equivariant Frames and the Impossibility of Continuous Canonicalization, ICML 2024.
+https://proceedings.mlr.press/v235/dym24a.html
+https://arxiv.org/html/2402.16077v2
+Okuma: tam HTML, §1.1/§2 tanımlar ve teorem kapsamı.
+Topolojik engeller yalnız sürekli gruplarla sınırlı değildir: bağlı uzayda serbest etki eden sonlu gruplarda sürekliliği koruyan unweighted frame tam Reynolds ortalamasına indirgenir. Weighted robust frames çözüm sınıfıdır. Bu sonuç bilgi kaybeden bozulmalar hakkında değildir; küçük C4 için dört elemanlı tam ortalama ucuz bir kontroldür. Tam simetrik noktalardan başka hiçbir yerde süreksizlik olmaz iddiası bu kaynaktan çıkmaz.
+
+04 — Feng, Xu, Tao, Self-Supervised Representation Learning by Rotation Feature Decoupling, CVPR 2019.
+https://openaccess.thecvf.com/content_CVPR_2019/html/Feng_Self-Supervised_Representation_Learning_by_Rotation_Feature_Decoupling_CVPR_2019_paper.html
+https://openaccess.thecvf.com/content_CVPR_2019/supplemental/Feng_Self-Supervised_Representation_Learning_CVPR_2019_supplemental.pdf
+Okuma: yayıncıdan indekslenmiş özet/yöntem ve ek §A pasajı; doğrudan PDF/HTML 403, tam metin okundu denmiyor.
+Varsayılan yönelimi belirsiz görüntüler rotasyon özdenetiminde gürültülü hedef yaratır. PU yaklaşımıyla belirsiz döndürülmüş örneklerin kaybını azaltır; rotasyonla ilgili/ilgisiz özellikleri ayırır. Dolayısıyla “rotasyon etiketi belirsiz olabilir” yeni değildir. Sabit P(X,Y) altında bankaya karşı bağlı model etkileşimini aynen test ettiği söylenmiyor.
+
+05 — Kasela et al., DESIRE-ME: Domain-Enhanced Supervised Information REtrieval using Mixture-of-Experts, ECIR 2024.
+https://arxiv.org/html/2403.13468v1
+Okuma: tam HTML, §3.2 ve deney kurulumundan seçili kısımlar.
+Query temsiline uzmanlar uygulanır; gate çok etiketli domain sınıflandırıcısıdır. Sigmoid/BCE gate eğitimi ile retrieval contrastive kaybı ayrıdır; uzman çıktıları normalize ağırlıklarla birleşir, skip yolu bulunur. Etiketle gate eğitimi genel yöntem iddiası olarak önceden vardır. Görüntü C4 kanonikleştirmesi veya tam bizim negatif bulgumuz değildir.
+
+06 — Jeon et al., Soft Task-Aware Routing of Experts for Equivariant Representation Learning (STAR), NeurIPS 2025.
+https://proceedings.nips.cc/paper_files/paper/2025/hash/1074541383db5ef12d6ac66d2f8e8d34-Abstract-Conference.html
+https://arxiv.org/html/2510.27222v1
+Okuma: tam HTML §4.1–4.2, ana deney tablosu ve Appendix B eğitim ayrıntıları.
+Ortak encoder üstünde invariant/equivariant projection uzmanları; iki görev router'ı soft karışım kurar. Paylaşılan ve göreve özgü bilgiyi ayırmayı hedefler. Augmentation parametreleri equivariant predictor'a girer. C4 dönüşüm etiketini gate CE ile öğretmekle aynı yöntem değildir. Eşdeğişkenlik + MoE birleşiminin tek başına yenilik sayılmasına karşı yakın çalışmadır.
+
+07 — Zamfir et al., Complexity Experts are Task-Discriminative Learners for Any Image Restoration (MoCE-IR), CVPR 2025.
+https://arxiv.org/html/2411.18466v2
+Okuma: tam HTML §3.1, karmaşıklık ağırlıklı auxiliary loss, Tablo 5–6, sınırlılıklar.
+Farklı kapasite/receptive-field uzmanları ve bir ortak uzman; parametre sayısıyla ölçeklenen importance regularization. MoE/load-balance, AMIR ve WM-MoE karşılaştırmaları; sonradan sabit uzman seçimi analizi. Bozulmaya özgü uzmanlık, paylaşım ve yönlendirme yeni değildir. Restorasyon sonuçları bizim sınıflandırma görevimizin kesin cevabı değildir; herhangi bir FiLM modelinin bankayı geçeceğine dair teorem de değildir.
+
+08 — Tian et al., Degradation-Aware Feature Perturbation for All-in-One Image Restoration, CVPR 2025.
+https://openaccess.thecvf.com/content/CVPR2025/html/Tian_Degradation-Aware_Feature_Perturbation_for_All-in-One_Image_Restoration_CVPR_2025_paper.html
+https://arxiv.org/abs/2505.12630
+Okuma: yayıncı indeksli özet; doğrudan yayıncı erişimi 403.
+Degradation-guided kanal shuffle/attention mask ile ortak ağın özelliklerini koşullandırır. “Ters dönüş yoksa bağımsız uzman şarttır” çıkarımına alternatif ortak-ağ tasarım ailesidir. Eşlenmiş bütçede bizim adayın bütün etkilerini açıkladığı ileri sürülmüyor.
+
+09 — Perez et al., FiLM: Visual Reasoning with a General Conditioning Layer, AAAI 2018 (2017 arXiv).
+https://arxiv.org/abs/1709.07871
+Okuma: arXiv özet ve künye.
+Koşullama bilgisine bağlı özellik bazında affine dönüşüm. Faktör-koşullu ortak ağ için temel güçlü kontrol; orijinal deney visual reasoning/CLEVR, bozulma uzmanlığı değil.
+
+10 — Rebuffi, Bilen, Vedaldi, Learning multiple visual domains with residual adapters, 2017.
+https://arxiv.org/abs/1705.08045
+Okuma: arXiv özet ve künye.
+Domain'ler arasında geniş parametre paylaşımı ve küçük residual adapter'lar, Visual Decathlon. “Her faktöre ayrı tam ağ” yerine paylaşım kontrolü. Her kaynak/görev/bütçe için adapter üstünlüğü kanıtlamaz.
+
+11 — Lawrence et al., Improving Equivariant Networks with Probabilistic Symmetry Breaking, ICLR 2025.
+https://arxiv.org/html/2503.21985v1
+https://openreview.net/pdf?id=ZE6lrLvATd
+Okuma: tam HTML Curie ilkesi, dağılımsal çıktı, seçili uygulama pasajları.
+Deterministik equivariant çıktının stabilizer sınırı ile dağılımsal simetri kırılmasını ayırır. Graph reconstruction/generation gibi çıktının simetri kırması gereken görevler. Invariant sınıflandırmanın bağımsız banka gerektirdiğine dayanak değildir.
+
+12 — Wang et al., M2IR: Proactive All-in-One Image Restoration via Mamba-style Modulation and Mixture-of-Experts, 16 Mart 2026 preprint.
+https://arxiv.org/abs/2603.14816
+Okuma: doğrudan arXiv özet.
+DA-CLIP yönlendirmeli bozulma uzmanları + ortak uzman ve encoder modulation. Yakın güncel tarama sinyali; tam yöntem/deney doğrulaması yapılmadı.
+
+13 — Zhang et al., CoRE-UIR: Prior-guided common and residual experts for efficient all-in-one remote sensing image restoration, 2026.
+https://www.sciencedirect.com/science/article/pii/S0924271626003850
+https://arxiv.org/abs/2607.27898
+Okuma: yayıncı özet/giriş/yöntem tanıtımı ve arXiv özeti; tam yöntem ve tablolar incelenmedi.
+Ortak dense expert + düşük rank residual uzmanlar, prior-guided global modulation ve yerel telafi. Tek/karma bozulma restorasyonu. Tersinmez bozulma + ortak/özel uzman ayrımı için çok yakın güncel öncül; görevin birebir eşdeğeri olarak sunulmuyor.
+
+14 — Badjie, Cecílio, Casimiro, Decoupling Mixture-of-experts Routing from Gradient Noise… (SEAS-GMoE), Expert Systems with Applications 309:131128, 2026.
+https://www.sciencedirect.com/science/article/pii/S0957417426000424
+Okuma: yayıncı özeti ve DOI sayfasından indekslenmiş §3.2/§3.2.2 yöntem pasajları; doğrudan DOI erişimi başarısız.
+Kümeleme/semantik pseudo-label ile uzman atama, supervised gate ve soft inference; MNIST/CIFAR10/GTSRB. Uzmanlar ile managing network güncellemelerinin gradient-decoupled olduğu ve gate için CE kullanıldığı belirtiliyor. “Semantik etiketle yönlendirme” genelliğindeki yenilik iddiasını daraltır. Tam deney tabloları ve performans iddiaları bağımsız denetlenmedi.
+
+15 — Lasy, Cai, Ayonrinde, RouterInterp: Understanding Superposed Specialisation in Mixture of Experts Routing, ICML 2026.
+https://proceedings.mlr.press/v306/lasy26a.html
+Okuma: yayıncı özeti/künye.
+Bir uzmanın tek geniş domain yerine ayrık ince özellikleri kodladığı hipotezi; SAE özellikleriyle routing açıklaması. Pilotun permutation hassasiyetini tek başına semantik uzmanlık diye adlandırmamaya destek olur. Büyük dil modeli sonucu; görüntü pilotuna genellenmiş kanıt değildir.
+
+16 — Kim, Ahn, Sohn, Restoring Spatially-Heterogeneous Distortions using Mixture of Experts Network, ACCV 2020.
+https://openaccess.thecvf.com/content/ACCV2020/html/Kim_Restoring_Spatially-Heterogeneous_Distortions_using_Mixture_of_Experts_Network_ACCV_2020_paper.html
+Okuma: yayıncı indeksli özet.
+Görüntünün farklı yerlerindeki farklı bozulmalar için ortak/bozulmaya özgü çok yollu temsil. Genel “non-invertible degradation experts” fikrinin 2025–26'dan da önce çalışıldığını gösterir; dar bir yeni mekanizma hipotezini kendiliğinden çürütmez.
+
+17 — Lawrence et al., To Augment or Not to Augment? Diagnosing Distributional Symmetry Breaking, ICLR 2026 (2025 preprint).
+https://proceedings.iclr.cc/paper_files/paper/2026/hash/106509d2c9263224610fe4145fbed3e8-Abstract-Conference.html
+https://arxiv.org/abs/2510.01349
+https://openreview.net/pdf/e810fc0e080face8c2a3a8b979438b9473336def.pdf
+Okuma: tam konferans PDF §2 ölçüt, §4 varsayımlar/teoremler, Tablo 1, Appendix C seçili pasajlar.
+Orijinal ve simetrize dağılımı ayıran classifier ölçütü, ayrıca task-dependent orientation usefulness. Gaussian ridge/ridgeless özel rejimlerde invariant hedefe rağmen invariant/noninvariant feature korelasyonları augmentation etkisini değiştirebilir. MNIST C4 dahil deneyler. Genel “poz önceli/dağılımsal simetri ve fayda” sorusu yakın çalışılmıştır. Sabit P(X,Y) ile yalnız yardımcı geçmiş etiketinin değiştirildiği bizim aday kontrastıyla aynı değildir; teoremleri her CNN/MoE için performans sıralaması sağlamaz.
+
+18 — Mondal et al., Equivariant Adaptation of Large Pretrained Models, NeurIPS 2023.
+https://arxiv.org/abs/2310.01647
+Okuma: doğrudan arXiv özet/künye.
+Kanonik yönelim ile pretrained modelin eğitim yönelim dağılımı uyuşmazlığını dataset-dependent prior ile ele alır. Başlangıç poz önceli/kanonikleştirme hizalamasının yeni olmadığını gösterir; bizim history-noise kontrastımızın birebir testi değildir.
+
+19 — Kaba, Ravanbakhsh, Symmetry Breaking and Equivariant Neural Networks, 2023/2024.
+https://arxiv.org/abs/2312.09016
+Okuma: doğrudan arXiv özet/künye.
+Örnek düzeyinde simetri kıramayan equivariant fonksiyonları relaxed equivariance ile genişletir. Stabilizer engeli ile sınıflandırma riskini aynı saymamak için ilgili kaynak.
+
+20 — Worrall, Welling, Deep Scale-spaces: Equivariance Over Scale, 2019.
+https://arxiv.org/abs/1905.11697
+Okuma: doğrudan arXiv özet/künye.
+Scale-space ve semigroup temelli scale-equivariant cross-correlation. Tersinmez dönüşümlerde de paylaşım kurulabildiğine örnek; bütün bozulmalar veya bağımsız bankaya genel üstünlük iddiası değildir.
+
+21 — Yoon et al., When Are Experts Misrouted? Counterfactual Routing Analysis in Mixture-of-Experts Language Models, 8 Mayıs 2026 preprint.
+https://arxiv.org/abs/2605.07260
+Okuma: doğrudan arXiv özet.
+Dondurulmuş dil modellerinde aynı token için eşit hesaplı alternatif top-k rotaları karşılaştırır; router-only müdahale. Yönlendirme kullanımı ile uzman kapasitesini ayıran teşhisler genel olarak yeni değildir. Seyrek token routing ile bizim dense küçük görüntü pilotu aynı değildir; yalnız komşu çalışma olarak kaydedildi.
+
+22 — Xu, Deng, Zeng, Softmax Routing Dynamics in Mixture-of-Experts Models: Collapse and Recovery, 29 Ekim 2026 preprint.
+https://arxiv.org/abs/2610.39442
+Okuma: doğrudan arXiv özet; henüz hakemli yayın statüsü doğrulanmadı.
+Softmax routing yoğunlaşma ve toparlanma dinamikleri; sabit/trainable uzman ayrımı, gradient contrast müdahalesi. Güncel optimizasyon literatürüne komşu. Teoremleri veya deneyleri bu turda tam incelenmedi; özgünlüğü reddeden merkezi kanıt yapılmadı.
+
+23 — Patrini et al., Making Deep Neural Networks Robust to Label Noise: a Loss Correction Approach, CVPR 2017.
+https://arxiv.org/html/1609.03683v2
+Okuma: tam HTML §4.1–4.2, theorem 1–2 varsayımları ve noise transition tanımı.
+Girdiyi değiştirmeyen class-conditional label noise; bilinen nonsingular geçiş matrisi ile backward/forward loss correction. Bizim yardımcı geçmiş etiketinin marjinal gürültü kanalına yakın temel kontrol. Alpha=1 uniformlaştırma matrisi singular olduğundan temiz geçmişin bu uçta geri kazanılacağı iddia edilemez. Orbitler içi bağımlılık veya MoE sonlu bütçe görev riski bu teoremlerin birebir sonucu değildir.
+
+24 — Wang et al., AdaMix: Mixture-of-Adaptations for Parameter-efficient Model Tuning, EMNLP 2022.
+https://aclanthology.org/2022.emnlp-main.388/
+Okuma: resmi özet/künye.
+Çoğu pretrained model ağırlığı donukken küçük adaptation modüllerinin karışımı. Banka yerine paylaşım+uyarlama için ilgili yöntem ailesi; dil modeli PEFT sonucu C4 görüntü sınıflandırmasında üstünlük teoremi değildir.
+
+25 — Kim, Kim, Kim, Learning Loss for Test-Time Augmentation, NeurIPS 2020.
+https://proceedings.neurips.cc/paper/2020/file/2ba596643cbbbc20318224181fa46b28-Paper.pdf
+Okuma: tam PDF §3.1–3.4.
+Ayrı küçük loss predictor, tek orijinal girdiden aday dönüşümlerin göreli kayıplarını tahmin eder; en düşük tahminli k dönüşümün sonuçları ortalanır. Predictor hedeflerini üretmek eğitimde bütün adayların değerlendirilmesini gerektirir. Yöntem örneğe uygun dönüşüm seçimini önceler; örneğe göre değişen k politikasının bütün bütçe koşullarını çözdüğü söylenmiyor.
+
+26 — Lin, Levie, Adaptive Canonicalization with Application to Invariant Anisotropic Geometric Networks, 2025 preprint, v3 16 Nisan 2026.
+https://arxiv.org/html/2509.24886v3
+Okuma: tam HTML §3.2–3.3 tanımlar/prior maximization, Appendix A seçili uygulamalar.
+Kanonikleştirme seçimi hem girdi hem tahminciye bağlıdır; prior/predictive confidence maximization. Koşullu süreklilik ve universal approximation sonuçları; grafik spektral baz ve nokta bulutu uygulamaları. Test-time view seçimi tek başına yenilik değildir. Bizim M2'de değişken görünüm sayısı politikamızı tam çözen çalışma olarak sunulmuyor.
+
+27 — Urbano et al., RECON: Robust symmetry discovery via Explicit Canonical Orientation Normalization, ICLR 2026.
+https://proceedings.iclr.cc/paper_files/paper/2026/hash/0c17a1fe0924238ebf7db6164759d503-Abstract-Conference.html
+Okuma: resmi proceedings özeti.
+Keyfi canonical referansları data-aligned hale getirme, örneğe özgü poz dağılımı ve test-time canonicalization. İlgili güncel işaret; tam yöntemi bu turda incelenmediğinden tek başına özgünlüğü çürüten merkezi kanıt yapılmadı.
+
+DIŞLANAN VEYA YALNIZ TARAMA İZİ OLAN SONUÇLAR
+OpenReview r1lI3ertwH kaydında rotasyon özdenetimiyle küme-bazlı uzman pretraining bulundu, ancak tam künye/doğrudan PDF erişimi doğrulanamadı; ana kanıta alınmadı. Benzer kelime geçen fakat farklı görevli çok sayıda arama sonucu, ikincil otomatik özet ve survey karar kümesine alınmadı. Kaynak sayısı bir kalite/özgünlük ölçütü değildir.
+
+ERİŞİM VE YORUM SINIRLARI
+Bazı CVF doğrudan sayfaları/PDF'leri 403 verdi; yalnız indeksli birincil pasajlar kullanıldı. Dym için arXiv tam metni, STAR için arXiv HTML ve erişilebilen proceedings PDF kullanıldı. OpenReview bot kontrolü aşılmadı. Bloglar, otomatik paper-note siteleri ve ikincil özetler karar kanıtına alınmadı. Hiçbir örnekte bir kaynağın çalışmadığı bütün olası karşılaştırmalar dışlanmış sayılmadı.

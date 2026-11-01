@@ -1,0 +1,13 @@
+ChatGPT Pro — actual post-results review, coordinator summary (not verbatim)
+Evidence packet submitted: 2026-11-01T08:16:19.127Z.
+First response check: 2026-11-01T08:21:46.932Z, more than five minutes later. Response complete; UI reported 3m43s of work. No intervening response checks.
+
+Decision: confirms NO_SUPPORT_FOR_BANK and recommends no five-new-seed confirmation of the current independent-bank superiority claim.
+Recomputed the supplied point means and paired differences and found them consistent. Cwide beats S in all three points; S-Cwide mean -0.4125 pp and supplied Bonferroni upper bound -0.03604 pp satisfy the frozen rule. The hindsight control envelope does not change this case because Cwide is the best matched control in each seed.
+Explicitly did NOT claim an independent audit of raw files, code or bootstrap implementation. Its interval assessment is conditional on the reported method. The coordinator performed the separate local integrity/count audit.
+Defends U as a legitimate fixed-recipe intervention control even though its accuracy is below single-model baselines. It is not an optimized-best-MoE benchmark.
+Rejects an evaluation-only soft-to-hard explanation of the +4.4917 pp gain: the hard-vs-soft intervention-gap difference is only about 0.075 pp. Other optimization mechanisms remain unresolved.
+Global clipping is a possible downstream route of the auxiliary-loss intervention, not an invalidation of that intervention. No pure-routing causal attribution is justified.
+Supports the narrow claim that transformation supervision helps this MoE under this MNIST C4 budget and recipe, but the independent bank does not exceed the matched learned-canonicalization control. Weaker B controls cannot rescue the strongest-control failure. Csmall proximity is not equivalence.
+U's large wrong-routing cost shows the functional importance of the trained gate-expert matching; it does not establish rotation semantics, group discovery, bank necessity or the mechanism of S's gain. Class/style partitioning could also produce such a cost. Simultaneously relabeling both sides differs from scrambling only experts.
+Investment recommendation: stop the present superiority claim; first conduct a narrow novelty review. Ask whether transformation-history identifiability yields a novel, testable prediction distinguishing supervised routing and canonicalization beyond existing work. If no such prediction and discriminating small experiment can be defined, close this project direction and preserve the pilot as a research record. Another dataset or more seeds in hope of a reversal is not a sufficient rationale.

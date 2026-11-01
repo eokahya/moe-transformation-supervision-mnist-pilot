@@ -1,0 +1,1699 @@
+{
+  "mode": "technical_smoke",
+  "run_dir": "/Users/emre/Documents/Antropic_Mech_Int/moe_transform_supervision/technical_outputs/technical_run2_final_smoke/smoke/run",
+  "units": "accuracies are fractions in per-run blocks; *_pp = percentage points",
+  "campaign_valid": true,
+  "train_wallclock_s": 7.193245250033215,
+  "cap_s": 600.0,
+  "runtime": {
+    "device": "mps",
+    "interop_threads": 2,
+    "mps_memory_fraction": 0.16025636714984115,
+    "mps_recommended_max_bytes": 26800603136,
+    "num_workers": 0,
+    "torch_threads": 2
+  },
+  "max_rss_bytes": 1225080832,
+  "run_status": {
+    "seed9001_U": "COMPLETE",
+    "seed9001_S": "COMPLETE",
+    "seed9001_Cwide": "COMPLETE",
+    "seed9001_Baux": "COMPLETE",
+    "seed9001_Bplain": "COMPLETE",
+    "seed9001_Csmall": "COMPLETE"
+  },
+  "u_validation_channel_mapping": {
+    "9001": {
+      "mapping_transform_to_channel": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "agreement_count": 12,
+      "argmax_confusion_transform_by_channel": [
+        [
+          1,
+          3,
+          0,
+          4
+        ],
+        [
+          2,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "validation_diagnostics": {
+    "seed9001_U": {
+      "soft07_acc": 0.25,
+      "soft10_acc": 0.25,
+      "hard_acc": 0.25,
+      "gate_acc": 0.375
+    },
+    "seed9001_S": {
+      "soft07_acc": 0.25,
+      "soft10_acc": 0.25,
+      "hard_acc": 0.25,
+      "gate_acc": 0.71875
+    },
+    "seed9001_Cwide": {
+      "soft07_acc": 0.25,
+      "soft10_acc": 0.25,
+      "hard_acc": 0.25,
+      "gate_acc": 0.6875
+    },
+    "seed9001_Baux": {
+      "soft07_acc": 0.15625,
+      "soft10_acc": 0.15625,
+      "hard_acc": 0.15625,
+      "gate_acc": 0.5
+    },
+    "seed9001_Bplain": {
+      "soft07_acc": 0.25,
+      "soft10_acc": 0.25,
+      "hard_acc": 0.25
+    },
+    "seed9001_Csmall": {
+      "soft07_acc": 0.25,
+      "soft10_acc": 0.25,
+      "hard_acc": 0.25,
+      "gate_acc": 0.71875
+    }
+  },
+  "pilot_per_run": {
+    "seed9001_U": {
+      "predictor": "FP32 device predictions (primary); float64 reconstruction reported as audit only",
+      "units": "fraction (0-1) unless suffixed _pp",
+      "n_originals": 8,
+      "n_views": 32,
+      "soft07_acc": 0.125,
+      "soft10_acc": 0.125,
+      "hard_acc": 0.125,
+      "soft07_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "hard_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "per_original_soft07_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "per_original_hard_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "float64_audit": {
+        "soft07_acc": 0.125,
+        "soft10_acc": 0.125,
+        "hard_acc": 0.125,
+        "soft07_pred_mismatches": 0,
+        "soft10_pred_mismatches": 0,
+        "hard_pred_mismatches": 0
+      },
+      "gate_mapping_transform_to_channel": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "gate_mapping_source": "fitted on validation only, applied unchanged",
+      "gate_acc": 0.28125,
+      "usage": {
+        "hard_overall": [
+          0.125,
+          0.28125,
+          0.0,
+          0.59375
+        ],
+        "soft_overall": [
+          0.24661215718875623,
+          0.32807188844150437,
+          0.015492401391399187,
+          0.4098235529783403
+        ],
+        "hard_by_transform": [
+          [
+            0.0,
+            0.375,
+            0.0,
+            0.625
+          ],
+          [
+            0.125,
+            0.25,
+            0.0,
+            0.625
+          ],
+          [
+            0.125,
+            0.375,
+            0.0,
+            0.5
+          ],
+          [
+            0.25,
+            0.125,
+            0.0,
+            0.625
+          ]
+        ],
+        "soft_by_transform": [
+          [
+            0.19990701969762686,
+            0.3751964247081292,
+            0.012784791671563222,
+            0.4121117639226807
+          ],
+          [
+            0.29964134574627954,
+            0.27186562208340476,
+            0.015064388146281017,
+            0.4134286440240346
+          ],
+          [
+            0.1934702137516278,
+            0.41186968195002044,
+            0.015569912322990667,
+            0.37909019197536103
+          ],
+          [
+            0.2934300495594904,
+            0.253355825024463,
+            0.01855051342476183,
+            0.43466361199128467
+          ]
+        ]
+      },
+      "expert_by_transform_acc": [
+        [
+          0.25,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.25,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.375,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.25,
+          0.125,
+          0.125,
+          0.125
+        ]
+      ],
+      "expert_by_transform_ce": [
+        [
+          2.70253631484604,
+          2.7606564316363755,
+          2.850791984429108,
+          2.944531507806488
+        ],
+        [
+          2.758064481926167,
+          2.8220546157449538,
+          2.8620479121743316,
+          2.9446519669984563
+        ],
+        [
+          2.831304520889577,
+          2.782347539946408,
+          2.8540274849200364,
+          2.9412077473112395
+        ],
+        [
+          2.798176185145874,
+          2.7857167139468255,
+          2.9242618720054696,
+          2.937597036889644
+        ]
+      ],
+      "true_route_acc": 0.15625,
+      "true_route_note": "oracle-label route diagnostic, NOT an upper bound; U uses the validation-fitted channel mapping",
+      "derangements": {
+        "identity_hard_acc": 0.125,
+        "identity_soft_acc": 0.125,
+        "derangements": [
+          {
+            "perm": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "hard_acc": 0.21875,
+            "soft_acc": 0.15625,
+            "hard_drop_pp": -9.375,
+            "soft_drop_pp": -3.125
+          },
+          {
+            "perm": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "hard_acc": 0.1875,
+            "soft_acc": 0.125,
+            "hard_drop_pp": -6.25,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "hard_acc": 0.21875,
+            "soft_acc": 0.15625,
+            "hard_drop_pp": -9.375,
+            "soft_drop_pp": -3.125
+          },
+          {
+            "perm": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "hard_acc": 0.1875,
+            "soft_acc": 0.125,
+            "hard_drop_pp": -6.25,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "hard_acc": 0.21875,
+            "soft_acc": 0.15625,
+            "hard_drop_pp": -9.375,
+            "soft_drop_pp": -3.125
+          },
+          {
+            "perm": [
+              3,
+              2,
+              0,
+              1
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "hard_acc": 0.1875,
+            "soft_acc": 0.125,
+            "hard_drop_pp": -6.25,
+            "soft_drop_pp": 0.0
+          }
+        ],
+        "mean_hard_drop_pp": -5.208333333333333,
+        "mean_soft_drop_pp": -1.0416666666666667,
+        "note": "float64 reconstruction from stored FP32 logits; gate fixed, experts relabelled"
+      }
+    },
+    "seed9001_S": {
+      "predictor": "FP32 device predictions (primary); float64 reconstruction reported as audit only",
+      "units": "fraction (0-1) unless suffixed _pp",
+      "n_originals": 8,
+      "n_views": 32,
+      "soft07_acc": 0.125,
+      "soft10_acc": 0.125,
+      "hard_acc": 0.15625,
+      "soft07_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "hard_acc_by_transform": [
+        0.25,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "per_original_soft07_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "per_original_hard_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "float64_audit": {
+        "soft07_acc": 0.125,
+        "soft10_acc": 0.125,
+        "hard_acc": 0.15625,
+        "soft07_pred_mismatches": 0,
+        "soft10_pred_mismatches": 0,
+        "hard_pred_mismatches": 0
+      },
+      "gate_mapping_transform_to_channel": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "gate_mapping_source": "identity (supervised)",
+      "gate_acc": 0.71875,
+      "usage": {
+        "hard_overall": [
+          0.1875,
+          0.21875,
+          0.28125,
+          0.3125
+        ],
+        "soft_overall": [
+          0.24015996522359848,
+          0.2326451942294998,
+          0.2298555270360806,
+          0.2973393135108211
+        ],
+        "hard_by_transform": [
+          [
+            0.625,
+            0.125,
+            0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.625,
+            0.0,
+            0.375
+          ],
+          [
+            0.0,
+            0.0,
+            0.875,
+            0.125
+          ],
+          [
+            0.125,
+            0.125,
+            0.0,
+            0.75
+          ]
+        ],
+        "soft_by_transform": [
+          [
+            0.3859942359326106,
+            0.17333924445920257,
+            0.2460231857780285,
+            0.19464333383015828
+          ],
+          [
+            0.16485751729460674,
+            0.4095523260443615,
+            0.10946641503089172,
+            0.31612374163014006
+          ],
+          [
+            0.21343507521547914,
+            0.12086138675983084,
+            0.4395403785146712,
+            0.22616315951001875
+          ],
+          [
+            0.19635303245169727,
+            0.2268278196546046,
+            0.1243921288207309,
+            0.45242701907296723
+          ]
+        ]
+      },
+      "expert_by_transform_acc": [
+        [
+          0.25,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.25,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.375,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.25,
+          0.125,
+          0.125,
+          0.125
+        ]
+      ],
+      "expert_by_transform_ce": [
+        [
+          2.721089116904218,
+          2.781117340240064,
+          2.8744104805228035,
+          2.887444803785309
+        ],
+        [
+          2.7830197981479046,
+          2.836573656701492,
+          2.8818817966229417,
+          2.889072645369141
+        ],
+        [
+          2.851412371909675,
+          2.802838029187372,
+          2.8732370265169123,
+          2.8885226617063067
+        ],
+        [
+          2.825863070378663,
+          2.8011945211784557,
+          2.9405873647961123,
+          2.8753604244408137
+        ]
+      ],
+      "true_route_acc": 0.15625,
+      "true_route_note": "oracle-label route diagnostic, NOT an upper bound",
+      "derangements": {
+        "identity_hard_acc": 0.15625,
+        "identity_soft_acc": 0.125,
+        "derangements": [
+          {
+            "perm": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 3.125,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "hard_acc": 0.1875,
+            "soft_acc": 0.125,
+            "hard_drop_pp": -3.125,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "hard_acc": 0.1875,
+            "soft_acc": 0.125,
+            "hard_drop_pp": -3.125,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 3.125,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "hard_acc": 0.1875,
+            "soft_acc": 0.125,
+            "hard_drop_pp": -3.125,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "hard_acc": 0.1875,
+            "soft_acc": 0.125,
+            "hard_drop_pp": -3.125,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 3.125,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              2,
+              0,
+              1
+            ],
+            "hard_acc": 0.1875,
+            "soft_acc": 0.125,
+            "hard_drop_pp": -3.125,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "hard_acc": 0.1875,
+            "soft_acc": 0.125,
+            "hard_drop_pp": -3.125,
+            "soft_drop_pp": 0.0
+          }
+        ],
+        "mean_hard_drop_pp": -1.0416666666666667,
+        "mean_soft_drop_pp": 0.0,
+        "note": "float64 reconstruction from stored FP32 logits; gate fixed, experts relabelled"
+      }
+    },
+    "seed9001_Cwide": {
+      "predictor": "FP32 device predictions (primary); float64 reconstruction reported as audit only",
+      "units": "fraction (0-1) unless suffixed _pp",
+      "n_originals": 8,
+      "n_views": 32,
+      "soft07_acc": 0.125,
+      "soft10_acc": 0.125,
+      "hard_acc": 0.125,
+      "soft07_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "hard_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "per_original_soft07_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "per_original_hard_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "float64_audit": {
+        "soft07_acc": 0.125,
+        "soft10_acc": 0.125,
+        "hard_acc": 0.125,
+        "soft07_pred_mismatches": 0,
+        "soft10_pred_mismatches": 0,
+        "hard_pred_mismatches": 0
+      },
+      "gate_mapping_transform_to_channel": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "gate_mapping_source": "identity (supervised)",
+      "gate_acc": 0.75,
+      "usage": {
+        "hard_overall": [
+          0.1875,
+          0.25,
+          0.28125,
+          0.28125
+        ],
+        "soft_overall": [
+          0.23113013138871086,
+          0.23715982806992272,
+          0.23618962726309742,
+          0.295520413278269
+        ],
+        "hard_by_transform": [
+          [
+            0.625,
+            0.125,
+            0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.75,
+            0.0,
+            0.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.875,
+            0.125
+          ],
+          [
+            0.125,
+            0.125,
+            0.0,
+            0.75
+          ]
+        ],
+        "soft_by_transform": [
+          [
+            0.3708881528016942,
+            0.17954387782407252,
+            0.25493548515640996,
+            0.19463248421782334
+          ],
+          [
+            0.15715323153122593,
+            0.41800158058846676,
+            0.11340436287060711,
+            0.3114408250097003
+          ],
+          [
+            0.2061149809503899,
+            0.12193123472019982,
+            0.4489698905167536,
+            0.22298389381265663
+          ],
+          [
+            0.19036416027153352,
+            0.2291626191469516,
+            0.12744877050861894,
+            0.45302445007289593
+          ]
+        ]
+      },
+      "expert_by_transform_acc": [
+        [
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ]
+      ],
+      "expert_by_transform_ce": [
+        [
+          2.5015801535636215,
+          2.5591653208660468,
+          2.5123242261669074,
+          2.546614153875221
+        ],
+        [
+          2.546614153875221,
+          2.5015801535636215,
+          2.5591653208660468,
+          2.5123242261669074
+        ],
+        [
+          2.5123242261669074,
+          2.546614153875221,
+          2.5015801535636215,
+          2.5591653208660468
+        ],
+        [
+          2.5591653208660468,
+          2.5123242261669074,
+          2.546614153875221,
+          2.5015801535636215
+        ]
+      ],
+      "true_route_acc": 0.125,
+      "true_route_note": "oracle-label route diagnostic, NOT an upper bound",
+      "derangements": {
+        "identity_hard_acc": 0.125,
+        "identity_soft_acc": 0.125,
+        "derangements": [
+          {
+            "perm": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              2,
+              0,
+              1
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          }
+        ],
+        "mean_hard_drop_pp": 0.0,
+        "mean_soft_drop_pp": 0.0,
+        "note": "float64 reconstruction from stored FP32 logits; gate fixed, experts relabelled"
+      }
+    },
+    "seed9001_Baux": {
+      "predictor": "FP32 device predictions (primary); float64 reconstruction reported as audit only",
+      "units": "fraction (0-1) unless suffixed _pp",
+      "n_originals": 8,
+      "n_views": 32,
+      "soft07_acc": 0.125,
+      "soft10_acc": 0.125,
+      "hard_acc": 0.125,
+      "soft07_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "hard_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "per_original_soft07_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "per_original_hard_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "float64_audit": {
+        "soft07_acc": 0.125,
+        "soft10_acc": 0.125,
+        "hard_acc": 0.125,
+        "soft07_pred_mismatches": 0,
+        "soft10_pred_mismatches": 0,
+        "hard_pred_mismatches": 0
+      },
+      "gate_acc": 0.5,
+      "gate_acc_source": "rotation head argmax"
+    },
+    "seed9001_Bplain": {
+      "predictor": "FP32 device predictions (primary); float64 reconstruction reported as audit only",
+      "units": "fraction (0-1) unless suffixed _pp",
+      "n_originals": 8,
+      "n_views": 32,
+      "soft07_acc": 0.125,
+      "soft10_acc": 0.125,
+      "hard_acc": 0.125,
+      "soft07_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "hard_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "per_original_soft07_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "per_original_hard_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "float64_audit": {
+        "soft07_acc": 0.125,
+        "soft10_acc": 0.125,
+        "hard_acc": 0.125,
+        "soft07_pred_mismatches": 0,
+        "soft10_pred_mismatches": 0,
+        "hard_pred_mismatches": 0
+      }
+    },
+    "seed9001_Csmall": {
+      "predictor": "FP32 device predictions (primary); float64 reconstruction reported as audit only",
+      "units": "fraction (0-1) unless suffixed _pp",
+      "n_originals": 8,
+      "n_views": 32,
+      "soft07_acc": 0.125,
+      "soft10_acc": 0.125,
+      "hard_acc": 0.125,
+      "soft07_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "hard_acc_by_transform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "per_original_soft07_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "per_original_hard_correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "float64_audit": {
+        "soft07_acc": 0.125,
+        "soft10_acc": 0.125,
+        "hard_acc": 0.125,
+        "soft07_pred_mismatches": 0,
+        "soft10_pred_mismatches": 0,
+        "hard_pred_mismatches": 0
+      },
+      "gate_mapping_transform_to_channel": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "gate_mapping_source": "identity (supervised)",
+      "gate_acc": 0.71875,
+      "usage": {
+        "hard_overall": [
+          0.1875,
+          0.21875,
+          0.28125,
+          0.3125
+        ],
+        "soft_overall": [
+          0.21929928298996806,
+          0.23646130992833628,
+          0.23784008545957003,
+          0.30639932162212574
+        ],
+        "hard_by_transform": [
+          [
+            0.625,
+            0.125,
+            0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.625,
+            0.0,
+            0.375
+          ],
+          [
+            0.0,
+            0.0,
+            0.875,
+            0.125
+          ],
+          [
+            0.125,
+            0.125,
+            0.0,
+            0.75
+          ]
+        ],
+        "soft_by_transform": [
+          [
+            0.35520703289632816,
+            0.17954833471858253,
+            0.2577773746021442,
+            0.20746725778294509
+          ],
+          [
+            0.14788993764326955,
+            0.4179234075189668,
+            0.11341471983984067,
+            0.320771934997923
+          ],
+          [
+            0.1951276247816847,
+            0.12154274328950591,
+            0.4525811638320099,
+            0.23074846809679955
+          ],
+          [
+            0.17897253663858978,
+            0.2268307541862896,
+            0.12758708356428525,
+            0.4666096256108354
+          ]
+        ]
+      },
+      "expert_by_transform_acc": [
+        [
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        [
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ]
+      ],
+      "expert_by_transform_ce": [
+        [
+          2.6337221828536865,
+          2.778268565864008,
+          2.7601743483205285,
+          2.746808751119632
+        ],
+        [
+          2.746808751119632,
+          2.6337221828536865,
+          2.778268565864008,
+          2.7601743483205285
+        ],
+        [
+          2.7601743483205285,
+          2.746808751119632,
+          2.6337221828536865,
+          2.778268565864008
+        ],
+        [
+          2.778268565864008,
+          2.7601743483205285,
+          2.746808751119632,
+          2.6337221828536865
+        ]
+      ],
+      "true_route_acc": 0.125,
+      "true_route_note": "oracle-label route diagnostic, NOT an upper bound",
+      "derangements": {
+        "identity_hard_acc": 0.125,
+        "identity_soft_acc": 0.125,
+        "derangements": [
+          {
+            "perm": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              2,
+              0,
+              1
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          },
+          {
+            "perm": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "hard_acc": 0.125,
+            "soft_acc": 0.125,
+            "hard_drop_pp": 0.0,
+            "soft_drop_pp": 0.0
+          }
+        ],
+        "mean_hard_drop_pp": 0.0,
+        "mean_soft_drop_pp": 0.0,
+        "note": "float64 reconstruction from stored FP32 logits; gate fixed, experts relabelled"
+      }
+    }
+  },
+  "primary_soft07_acc_pp": {
+    "U": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "S": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Cwide": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Baux": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Bplain": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Csmall": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    }
+  },
+  "hard_acc_pp": {
+    "U": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "S": {
+      "per_seed": [
+        15.625
+      ],
+      "mean": 15.625
+    },
+    "Cwide": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Baux": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Bplain": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Csmall": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    }
+  },
+  "soft10_acc_pp": {
+    "U": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "S": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Cwide": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Baux": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Bplain": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    },
+    "Csmall": {
+      "per_seed": [
+        12.5
+      ],
+      "mean": 12.5
+    }
+  },
+  "contrasts_soft07": {
+    "S-U": {
+      "contrast": "S-U",
+      "per_seed_pp": [
+        0.0
+      ],
+      "mean_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs",
+      "upper_one_sided_pp": 0.0,
+      "upper_one_sided_level": 0.9833333333333333
+    },
+    "S-Cwide": {
+      "contrast": "S-Cwide",
+      "per_seed_pp": [
+        0.0
+      ],
+      "mean_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs",
+      "upper_one_sided_pp": 0.0,
+      "upper_one_sided_level": 0.9833333333333333
+    },
+    "S-Baux": {
+      "contrast": "S-Baux",
+      "per_seed_pp": [
+        0.0
+      ],
+      "mean_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs",
+      "upper_one_sided_pp": 0.0,
+      "upper_one_sided_level": 0.9833333333333333
+    },
+    "S-Bplain": {
+      "contrast": "S-Bplain",
+      "per_seed_pp": [
+        0.0
+      ],
+      "mean_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs",
+      "upper_one_sided_pp": 0.0,
+      "upper_one_sided_level": 0.9833333333333333
+    },
+    "S-Csmall": {
+      "contrast": "S-Csmall",
+      "per_seed_pp": [
+        0.0
+      ],
+      "mean_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs",
+      "upper_one_sided_pp": 0.0,
+      "upper_one_sided_level": 0.9833333333333333
+    }
+  },
+  "contrasts_hard": {
+    "S-U": {
+      "contrast": "S-U",
+      "per_seed_pp": [
+        3.125
+      ],
+      "mean_pp": 3.125,
+      "ci_pp": [
+        0.0,
+        9.375
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs"
+    },
+    "S-Cwide": {
+      "contrast": "S-Cwide",
+      "per_seed_pp": [
+        3.125
+      ],
+      "mean_pp": 3.125,
+      "ci_pp": [
+        0.0,
+        9.375
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs"
+    },
+    "S-Baux": {
+      "contrast": "S-Baux",
+      "per_seed_pp": [
+        3.125
+      ],
+      "mean_pp": 3.125,
+      "ci_pp": [
+        0.0,
+        9.375
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs"
+    },
+    "S-Bplain": {
+      "contrast": "S-Bplain",
+      "per_seed_pp": [
+        3.125
+      ],
+      "mean_pp": 3.125,
+      "ci_pp": [
+        0.0,
+        9.375
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs"
+    },
+    "S-Csmall": {
+      "contrast": "S-Csmall",
+      "per_seed_pp": [
+        3.125
+      ],
+      "mean_pp": 3.125,
+      "ci_pp": [
+        0.0,
+        9.375
+      ],
+      "ci_level": 0.95,
+      "ci_note": "two-sided percentile paired original-ID cluster bootstrap, conditional on the fitted seed runs"
+    }
+  },
+  "envelope_soft07": {
+    "contrast": "S-max(Cwide,Baux,Bplain)",
+    "per_seed_pp": [
+      0.0
+    ],
+    "per_seed_argmax_control": [
+      "Cwide"
+    ],
+    "mean_pp": 0.0,
+    "ci_pp": [
+      0.0,
+      0.0
+    ],
+    "ci_level": 0.95,
+    "note": "conservative hindsight control envelope, not a deployable selected baseline"
+  },
+  "mismatch": {
+    "Delta_h_pp": 3.125,
+    "Delta_s_pp": 0.0,
+    "MISMATCH_CONSISTENT": true,
+    "note": "consistent with soft/hard mismatch; not causal proof"
+  },
+  "bootstrap": {
+    "n": 2000,
+    "seed": 20261102,
+    "resampling_unit": "pilot original ID (all 4 views together); same draws for all arms/seeds",
+    "conditional_on": "1 fitted seed runs; not a seed-population interval"
+  },
+  "decision": {
+    "label": "NOT_APPLICABLE_TECHNICAL_SMOKE",
+    "rule_output_on_technical_data": {
+      "label": "NO_SUPPORT_FOR_BANK",
+      "go_criteria": {
+        "mean_S_minus_U_ge_0.50pp": false,
+        "ci_lower_S_minus_U_gt_0": false,
+        "envelope_mean_ge_1.00pp": false,
+        "mean_S_minus_Cwide_ge_1.00pp": false,
+        "all_seed_S_minus_Cwide_gt_0": false,
+        "mean_S_minus_Baux_ge_1.00pp": false,
+        "all_seed_S_minus_Baux_gt_0": false,
+        "mean_S_minus_Bplain_ge_1.00pp": false,
+        "all_seed_S_minus_Bplain_gt_0": false
+      },
+      "no_support_criteria": {
+        "Cwide": {
+          "control_ge_S_all_seeds": true,
+          "bonferroni_upper_S_minus_control_lt_1.00pp": true,
+          "bonferroni_upper_pp": 0.0
+        },
+        "Baux": {
+          "control_ge_S_all_seeds": true,
+          "bonferroni_upper_S_minus_control_lt_1.00pp": true,
+          "bonferroni_upper_pp": 0.0
+        },
+        "Bplain": {
+          "control_ge_S_all_seeds": true,
+          "bonferroni_upper_S_minus_control_lt_1.00pp": true,
+          "bonferroni_upper_pp": 0.0
+        }
+      },
+      "note": "pilot investment rule only; no significance, equivalence or seed-population claim"
+    },
+    "note": "technical smoke on 32 technical originals; NOT a scientific result"
+  }
+}

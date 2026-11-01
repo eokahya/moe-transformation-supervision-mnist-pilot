@@ -1,0 +1,50 @@
+{
+  "arm": "U",
+  "experts_executed_per_input": 4,
+  "final_checkpoint_sha256": "8ab4136d175988c92d01e4a388a42c8e760a5cad621c2f22e2c466bcdf9ff5ce",
+  "finished_utc": "2026-11-01T08:03:35.921065+00:00",
+  "init_hashes": {
+    "experts.0": "31a3217dde14357266b92268c0ec7a723fd471de3d0ca2ac03152cdb3f622ed3",
+    "experts.1": "ee04813765eee60a8c0cf83e61ccaded79e9913c94be38d13caa9780b8a31d3e",
+    "experts.2": "f5714c388e152453d85b1997d21e0415f0f3c88e3c2c3746abe85e451d30712f",
+    "experts.3": "a694d49bf9975279b52c45a3109c9e2ad7991bfadfa0aebc5015b55f7ca91b19",
+    "full": "add3c35bfde52e9aafe0ba1c70f6b55b07c55a93efdbb8d7e24d2ff21fd7645a",
+    "gate": "360b3b43456d50928d8223914523c2b90910d983654f1ccd4b55466311c5d061"
+  },
+  "latency": {
+    "batch": 128,
+    "device": "mps",
+    "execution": "dense: all experts executed for hard and soft outputs",
+    "experts_executed_per_input": 4,
+    "mean_ms": 1.9874049769714477,
+    "median_ms": 1.6573334578424692,
+    "p90_ms": 2.8146083466708665,
+    "repeats": 50,
+    "warmup": 10
+  },
+  "seed": 17,
+  "started_utc": "2026-11-01T08:02:38.810547+00:00",
+  "status": "COMPLETE",
+  "summary": {
+    "arm": "U",
+    "batch_size": 128,
+    "epochs": 20,
+    "final_state_sha256": "c0619a39ce34b390b19d7bafcea76f470ad7a61b0a1963e5aef10084c84762d6",
+    "initial_state_sha256": "add3c35bfde52e9aafe0ba1c70f6b55b07c55a93efdbb8d7e24d2ff21fd7645a",
+    "max_rss_bytes": 826130432,
+    "n_train_originals": 3000,
+    "n_train_views": 12000,
+    "peak_sampled_memory": {
+      "mps_current_allocated_bytes": 81959936,
+      "mps_driver_allocated_bytes": 1130266624
+    },
+    "schedule": {
+      "gumbel_sha256": "689dd51ad1591c2852f0d428af4e73b7f95346babd4b286e6c252fe796d55ac0",
+      "order_sha256": "1f9441035137cdc46f19bf5c9214f44447289519fed7edc03162ee46451485af"
+    },
+    "seed": 17,
+    "steps": 1880,
+    "train_seconds": 56.428665958112106
+  },
+  "total_params": 182956
+}

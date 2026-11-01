@@ -1,0 +1,27 @@
+{
+  "freeze_verified": true,
+  "completed_runs": 18,
+  "pilot_files": 18,
+  "per_run_device_accuracy": {
+    "seed17_Baux": 0.94675,
+    "seed17_Bplain": 0.944,
+    "seed17_Csmall": 0.953125,
+    "seed17_Cwide": 0.958375,
+    "seed17_S": 0.957125,
+    "seed17_U": 0.9145,
+    "seed29_Baux": 0.9445,
+    "seed29_Bplain": 0.938875,
+    "seed29_Csmall": 0.952625,
+    "seed29_Cwide": 0.95925,
+    "seed29_S": 0.956125,
+    "seed29_U": 0.90775,
+    "seed43_Baux": 0.945,
+    "seed43_Bplain": 0.941375,
+    "seed43_Csmall": 0.95875,
+    "seed43_Cwide": 0.96575,
+    "seed43_S": 0.95775,
+    "seed43_U": 0.914
+  },
+  "hashes_verified": true,
+  "paired_init_and_schedules_verified": true
+}

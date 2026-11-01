@@ -1,0 +1,3 @@
+epoch,tau,steps,n_views,task_ce,gate_ce,balance,entropy,rot_ce,total,train_stochastic_acc,grad_norm_mean,grad_norm_max,epoch_seconds,val_soft07_acc,val_hard_acc,val_gate_or_rot_acc,mps_current_allocated_bytes,mps_driver_allocated_bytes
+1,1.5,3,64,2.2735007405281067,,,,,2.2735007405281067,0.09375,1.6619495153427124,2.638373613357544,0.17537950002588332,0.125,0.125,,14715904,84164608
+2,0.7,3,64,2.0229601114988327,,,,,2.0229601114988327,0.203125,1.6335691213607788,2.4055087566375732,0.04594383295625448,0.25,0.25,,14980096,84164608

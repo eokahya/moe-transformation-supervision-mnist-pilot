@@ -1,0 +1,33 @@
+Koordinatörün deney öncesi analitik kontrolleri — 2026-11-01
+Bu not yeni ölçüm veya yayınlanmış yeni teorem değildir; aday hipotezleri ayıklamak içindir.
+
+1. Sabit gözlenen dağılım altında geçmiş etiketi belirsizliği kurulabilir.
+C4'te z,y temel örnek; t uniform net poz olsun. Gözlenen x=R_t z sabit tutulur. h~q_eta, z,y,t'den bağımsız gizli başlangıç pozu; a=t-h (mod4) uygulanan işlem etiketi olsun. Bu, z'=R_h z üzerine R_a uygulanarak aynı x'in elde edilmesine eşdeğerdir. q_eta değişince P(X,Y) değişmez; işlem etiketinin X'ten çıkarılabilirliği değişebilir. h uniform iken a, X'ten bağımsızdır: gate için nüfus düzeyinde en iyi doğruluk 1/4, minimum CE log4. Bu basit bilgi sınırı başlı başına yeni hipotez değildir. Tamamı uniform dönüşlerle üretilmeyen bir veri tasarımında P(X,Y)'nin sabitliği ayrıca gösterilmelidir.
+
+2. Belirsiz gate hedefi, sınıflandırma için zorunlu bilgi kaybı değildir.
+F(x)=(1/4) sum_g f(R_-g x) her f için C4-invarianttır. R_t yörüngesindeki terimler yalnız yeniden sıralanır. Dolayısıyla uygulanan tarihsel a'nın bulunamaması, invariant sınıflandırmanın yapılamaması anlamına gelmez. Bu kontrolün başarısı/başarısızlığı yeni eğitim yapılmadan bilinmez; fakat representational impossibility iddiasını ortadan kaldırır.
+
+3. Bayes ayrıştırması ile pilot karışımı farklıdır.
+Bağımsız seçilen uygulanmış dönüşüm a, kaynak dağılımı P0, uygun ters dönüş ve doğru source posterior altında:
+P(y|x) = sum_a P(a|x) P0(y|R_-a x).
+Bu total probability kimliğidir. Kaynak P0 gizli başlangıç pozuyla karışıksa ilgili P0 da buna göre değişir. Uniform geçmişte ortak ağın mutlaka upright posterior öğrenmesi varsayılamaz.
+Kimlik sınıf OLASILIKLARININ ortalaması içindir. Softmax(sum q_g logits_g) genel olarak sum q_g softmax(logits_g) değildir. Pilot ilkini, ayrıca sıcaklık ve Gumbel eğitimi kullanır. Dolayısıyla doğru Bayes kimliği, pilotun tüm finite-sample/finite-budget optimizasyon farklarını çözmüş değildir. Böyle bir farkın kalması da kendiliğinden yeni mekanizma demek değildir.
+
+4. Öğrenilen gate ≠ garantili equivariant dağılım.
+Cwide'ın sıradan MLP gate'i kendi başına p(g|x) için grup dönüşüm yasasını sağlamaz. Kim'in garantileri koşulludur. Tied inverse-transformed expert ailesi ile bu garantili yöntem aynı olarak raporlanmamalıdır. Etiket-değiştiren hedeflerde Cwide'ın zorunlu olarak invariant olduğu da varsayılamaz; açık output representation veya equivariance koşulu gerekir.
+
+5. Tersinmezlik ve rank iddiası.
+Bir bozulmanın tersinin bulunmaması, ayrı tam uzmanların şart olduğu sonucunu vermez. Fonksiyon sınıfı, bottleneck ve veri dağılımı tanımlanmadan 'ortogonal bilgi kaybı bir rank eşiği yaratır' sayısal hipotezi belirlenmiş değildir. FiLM feature-wise affine modulation, düşük-rank weight update ile aynı kısıt değildir. Toplam parametre eşleme, aktif parametre ve FLOP eşleme ayrı kısıtlardır; mimari gösterilmeden üçünün eşzamanlı eşlendiği varsayılamaz. Bir ortak ağın bütün uzman işlevlerini genel olarak temsil edebilmesi de sabit bütçede aynı optimizasyon performansı sağlayacağını kanıtlamaz.
+
+6. Özgünlük kapısı mantığı.
+'Aynı karşılaştırmayı bulamadık' olumlu özgünlük kanıtı değildir. 'Yakın çalışmalar var' da dar bir yeni etkileşimi kesin dışlamaz. Deney kararı, açık müdahale, yönlü ve gerekçeli öngörü, güçlü ayırt edici kontrol, en yakın yönteme göre kalan boşluk ve önceden yazılabilir vazgeçme kuralının birlikte bulunmasına dayanmalıdır. Sayısal etki eşiğini gerekçesiz biçimde önceki pilotun 1 puan eşiğinden kopyalamak yeterli değildir.
+
+7. Pro'nun marjinal gürültü indirgemesi (koordinatörce cebirsel kontrol edildi).
+q_alpha=(1-alpha)delta_0+alphaUniform(C4) seçilirse, P(a=g|x)=(1-alpha)P(t=g|x)+alpha/4. Beklenen yardımcı CE temiz-history CE ile uniform-target CE'nin karışımıdır. Bu tek-örnek marjinal kimliğidir; h bütün bir orijinalin görünümlerinde ortaksa görünümler arası bağımlılık korunur, iid corruption ile tüm ortak dağılım aynı değildir. Population additive loss eşitliği finite-batch gradient covariance veya sonlu örneklem öğrenme dinamiklerinin de aynı olduğunu göstermez. Olası yeni katkı tam burada açık bir mekanizma etkileşimi göstermeyi gerektirir; yalnız farklı ortak dağılım kurmak başarı hipotezi değildir.
+Patrini tipi geçiş matrisi Q=(1-alpha)I+alpha 11^T/4, alpha<1 için tersinirdir; alpha=1'de singular. Düzeltme kontrolünün geri kazanım garantisi uç noktaya taşınmamalı; finite optimization/görev kaybıyla etkileşimi ayrıca değerlendirilmelidir.
+
+8. Uniform gate sonucu doğru kapsamda.
+Alpha=1'de yalnız yardımcı CE'nin population minimizer'ı uniformdur. Toplam görev kaybı, gate CE, entropy/balance ve finite-budget optimizasyon birlikteyken gate'in uniforma zorunlu yakınsadığı çıkarılamaz. Varsayımsal uniform gate altında tied C4 karışım tam grup ortalamasıdır; bunun öğrenilen gate için kaçınılmaz sonuç olduğu söylenmemelidir.
+
+9. Coherent/iid × equivariance etkileşiminin bilgi karıştırıcısı.
+Pro'nun son çapraz turundaki I=(R_eq,iid-R_eq,coh)-(R_free,iid-R_free,coh) kontrastı ölçülebilir fakat işareti henüz gerekçelendirilmiş değil. Ana görev P(X,Y)'sinin ve yardımcı hedefin tek-görünüm marjinalinin eşitliği, bütün görünümlerin ortak yardımcı gözetim bilgisini eşitlemez. Alpha<1 gibi uygun koşullarda bağımsız hataları görünümler üzerinden birleştirmek hatayı azaltabilir; ortak h hatası aynı şekilde ortalanmaz. Alpha=1'de bağımsız uniform etiketlerden de kayıp clean history geri kazanılamaz. Bu nedenle gözlenen etkileşimi yalnız optimizasyon veya uzmanlık diye etiketlemek doğru olmaz. Rakip bilgi/uyum/optimizasyon açıklamalarını ayıracak kontrol henüz kurulmadı.

@@ -1,0 +1,10 @@
+Observed Claude desktop Chat, Fable 5.1 Extra, 2026-11-01.
+Coordinator summary, not verbatim. Session167847e1-ab42-406f-bc1f-cd9d4ccf30f5 retains full response.
+
+Decision: continue narrowly. C1 strongest same-architecture signal, but suspects anti-collapse repair because task-only MoE underperforms its small singleCNN and top1 usage has a zero expert. Called baseline collapsed; coordinator challenged this as not established by tiny unpaired accuracy difference or hard usage alone.
+Structural argument: tied/canonical model can be embedded in same-width independent expert family by rotating kernels and permuting final head. Initial wording that convolutions commute with rotation challenged: fixed arbitrary kernel does not commute; conjugation/transformed kernel relation is needed. Equal-total-parameter wider baseline is not same-width containment.
+Arms:20Ksingle reference;183Ksingle;183Kaux;taskMoE;supMoE;20Kclassifier+same gate canonicalizer, classifier trained canonical true images. Oracle route/canonicalization and single group-average evaluation.3paired seeds,3000 originals (validation wording ambiguous),500validation,1000test,lr1e-3/3e-4 plus softmax option considered.
+Thresholds proposed: replication hard+3pp allseeds;softgain<1pp andhard>=3pp indicates mismatch;simple baseline within1pp invalidates bank narrative;wrong-route>=10pp anddiagonal specialization;oracle gap>=2pp indicates gate bottleneck;go+2pp strongest controls in>=2/3seeds andwrong-route>=10pp.
+Coordinator challenged causal/equivalence wording and arbitrary wrong-route threshold. Conditional clusterCI and seed variability must be distinct. Wrong-route cost shows learned dependence, not comparative necessity.
+Challenges: GPTPro must specify legitimate task-only baseline criterion; Antigravity must explain why independent experts could win exact canonicalization or justify moving to noninvertible factors.
+Cross-turn actual summaries exchanged with Antigravity and coordinator objections. Awaiting replies and GPTPro.

@@ -1,0 +1,25 @@
+Primary-source checks on 2026-11-01. Bounded check, not exhaustive novelty certification.
+
+Kaba et al., ICML 2023, Equivariance with Learned Canonicalization Functions.
+https://proceedings.mlr.press/v202/kaba23a.html
+Publisher abstract confirms learned canonicalization combined with ordinary backbones and comparison against equivariant methods.
+
+Kim et al., Learning Probabilistic Symmetrization for Architecture Agnostic Equivariance, arXiv 2306.02866 (2023; revised 2024).
+https://arxiv.org/abs/2306.02866
+Primary abstract confirms learned equivariant distribution for symmetrizing an arbitrary backbone. A tied transformed expert mixture needs explicit comparison; tying alone is not a novelty claim.
+
+Kasela et al., DESIRE-ME, ECIR 2024.
+https://arxiv.org/abs/2403.13468
+Primary abstract confirms domain-conditioned gating and experts. Generic factor-supervised routing is not sufficient novelty.
+
+Jeon et al., STAR, NeurIPS 2025.
+https://proceedings.nips.cc/paper_files/paper/2025/hash/1074541383db5ef12d6ac66d2f8e8d34-Abstract-Conference.html
+Official proceedings confirms MoE projection heads for invariant/equivariant representation learning. This is adjacent, not the same direct transformation-to-expert classifier.
+
+Unverified references in the supplied review remain attributed to that review unless separately checked. No exhaustive novelty assertion is made.
+
+Technical primary-source issue report (not proof of historical run cause):
+https://github.com/pytorch/pytorch/issues/159103
+F.gumbel_softmax returnsNaN onMPS, opened2025-07-24, reportedtorch2.6.0; report links zero exponential draws to infinite logarithms/NaNsoftmax. Consistent with the oldClaudeCode hypothesis; no historical checkpoint replay donehere.
+https://github.com/pytorch/pytorch/issues/192577
+Related2026-08-08 report ofMPS exponential zeros in multinomial fastpath, differenttorchversion and downstreamoperator. Corroborates a hazardclass, not an exactversion-independent failure rate.

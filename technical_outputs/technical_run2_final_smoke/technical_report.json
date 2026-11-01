@@ -1,0 +1,226 @@
+{
+  "runtime": {
+    "device": "mps",
+    "torch_threads": 2,
+    "interop_threads": 2,
+    "num_workers": 0,
+    "mps_memory_fraction": 0.16025636714984115,
+    "mps_recommended_max_bytes": 26800603136
+  },
+  "torch": "2.6.0",
+  "started": "2026-11-01 11:00:14",
+  "data_audit": {
+    "file_sha256": {
+      "images_sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+      "labels_sha256": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+    },
+    "split_sha256": {
+      "pilot": "6aca8028942c97889786b234c708377712b4338831434974db4d7c7921592127",
+      "technical": "63c2d0e4ef0c4124fd1eeecfc073159cf17d17d2d314e9bd405080887f0c5d71",
+      "train": "484ed57def7ac29525217870845b4996ea70da41ad9cdac869ecf58088a64bf6",
+      "val": "5b257ced6d1f2db33da14ebc5bc4518d1e1c78fad51bd181b18ae5398776af34"
+    },
+    "counts": {
+      "train": 3000,
+      "val": 1000,
+      "pilot": 2000,
+      "technical": 32
+    },
+    "per_class": {
+      "train": [
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+      ],
+      "val": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "pilot": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "technical": [
+        5,
+        4,
+        3,
+        2,
+        4,
+        2,
+        3,
+        4,
+        3,
+        2
+      ]
+    },
+    "pairwise_disjoint": true,
+    "ok": true
+  },
+  "param_counts": {
+    "U": {
+      "computed": 182956,
+      "expected": 182956,
+      "rel_to_S": 0.0
+    },
+    "S": {
+      "computed": 182956,
+      "expected": 182956,
+      "rel_to_S": 0.0
+    },
+    "Cwide": {
+      "computed": 183177,
+      "expected": 183177,
+      "rel_to_S": 0.0012079407070553216
+    },
+    "Baux": {
+      "computed": 182110,
+      "expected": 182110,
+      "rel_to_S": -0.004624062616148117
+    },
+    "Bplain": {
+      "computed": 181658,
+      "expected": 181658,
+      "rel_to_S": -0.007094601980804138
+    },
+    "Csmall": {
+      "computed": 121486,
+      "expected": 121486,
+      "rel_to_S": -0.3359824220031046
+    }
+  },
+  "cpu_mps_init": {
+    "U": {
+      "gate_logits": {
+        "max_abs_diff": 1.7881393432617188e-07,
+        "max_abs_value": 0.5541699528694153,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 6.258487701416016e-07,
+        "max_abs_value": 0.6281843781471252,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 2.384185791015625e-07,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    },
+    "S": {
+      "gate_logits": {
+        "max_abs_diff": 1.7881393432617188e-07,
+        "max_abs_value": 0.5541699528694153,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 6.258487701416016e-07,
+        "max_abs_value": 0.6281843781471252,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 2.384185791015625e-07,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    },
+    "Cwide": {
+      "gate_logits": {
+        "max_abs_diff": 1.7881393432617188e-07,
+        "max_abs_value": 0.5541699528694153,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 2.086162567138672e-07,
+        "max_abs_value": 0.2575220763683319,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 9.685754776000977e-08,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    },
+    "Baux": {
+      "class_logits": {
+        "max_abs_diff": 1.5273690223693848e-07,
+        "max_abs_value": 0.19447427988052368,
+        "within_tol": true
+      },
+      "rot_logits": {
+        "max_abs_diff": 1.695007085800171e-07,
+        "max_abs_value": 0.30171358585357666,
+        "within_tol": true
+      },
+      "ok": true
+    },
+    "Bplain": {
+      "class_logits": {
+        "max_abs_diff": 1.5273690223693848e-07,
+        "max_abs_value": 0.19447427988052368,
+        "within_tol": true
+      },
+      "ok": true
+    },
+    "Csmall": {
+      "gate_logits": {
+        "max_abs_diff": 1.7881393432617188e-07,
+        "max_abs_value": 0.5541699528694153,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 6.258487701416016e-07,
+        "max_abs_value": 0.5973657369613647,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 2.086162567138672e-07,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    }
+  },
+  "smoke": {
+    "phase_guard_before_training": "blocked: no campaign status; training has not run",
+    "campaign_seconds": 7.468008584110066,
+    "run_status": {
+      "seed9001_Baux": "COMPLETE",
+      "seed9001_Bplain": "COMPLETE",
+      "seed9001_Csmall": "COMPLETE",
+      "seed9001_Cwide": "COMPLETE",
+      "seed9001_S": "COMPLETE",
+      "seed9001_U": "COMPLETE"
+    },
+    "pilot_evaluated": true,
+    "phase_guard_second_pilot_eval": "blocked: pilot set already evaluated once; refusing re-evaluation",
+    "decision": "NOT_APPLICABLE_TECHNICAL_SMOKE",
+    "ok": true
+  },
+  "finished": "2026-11-01 11:00:23"
+}

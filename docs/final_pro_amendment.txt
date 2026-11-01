@@ -1,0 +1,17 @@
+READ BEFORE FINALIZING IMPLEMENTATION. GPTPro final cross-audit arrived2026-11-01T07:37:39Z and approves sixarm18runpilot with these mandatoryclarifications, incorporated into rootPROTOCOL.txt.
+- NO_SUPPORT uses3Bonferroni ONE-SIDED98.333333% bootstrapupperbounds (approxsimultaneous95%), notunadjusted95%bounds;prespecifiedcontrolsCwide/Baux/Bplain. Ordinary95%descriptiveCIcanremain. Decisionfixturetestmustcoverdifference.
+- Add counterfactualidentitytest: U and S with auxweightforced0,sameinit/batch/Gumbel, yield sameloss/grads/Adamupdate. UislegitimateasinterventioncontrolregardlessofbeatingsmallCNN,notclaimedoptimizedMoE.
+- BothGumbellogarithmsCPU;transferfiniteFP32noisetoMPS.
+- U/S/C allbalance0.1entropy0.01 usingsoftmax(rawz);factorCErawz;BauxCE1,noBregularizers.
+- Fixedfinalepoch20,notval-best;splitfixed;bootstrapresampleoriginalIDsjointlyacrossallarms/views/seeds,compute3seedmeancontrast.
+-60mincap includesfulltrainpath;incomplete/failed =>INVALID,retainallrecords,nofavorablesubset.
+- GO usesconservativeperseedmaxmatchedcontrolenvelope+1pp as alreadyinhandoff,3/3positiveforeachpairedcontrast,S-U>=0.5ppandCIlo>0. Csmallsecondary.
+Please clean prose spacing in your deliverable protocol/README; preserve exact meanings and numericcriteria. Keep coordinatorPROTOCOL.txt +thisaddendum inmanifest. Materialambiguitiesmustbedisclosedbeforerun. Technicalonly untilcoordinatorfreezes.
+
+Coordinator early implementation audit (07:42Z, files still being authored):
+- Current train.py checks inputs/outputs/loss/grads only after backward and does not inspect intermediate features. Protocol asks first nonfinite localization. Before freeze, add lightweight named forward-feature finite flags (or equivalent) and validate forward/loss before backward; on failure save first detected layer/tensor and offending batch, without claiming an unobserved first computational cause. Check gradients before optimizer, params/optimizer after. Include an intermediate-feature injection test. Benchmark this actual guarded path.
+- Current DataProvider comment says pilot images dropped, but images[i] arrays are views retaining the full original array as .base. Make kept images explicit copies if claiming pilot pixels removed from retained state; no model leakage was observed, this is a guard/provenance correctness issue. The phase token is an API discipline guard, not a security boundary; describe it accordingly.
+
+Additional early audit notes (07:43Z):
+- infer.evaluate_viewset currently calls argmax before checking logits finiteness, despite its docstring. Check/reject nonfinite forward tensors BEFORE any prediction or metric; caller must persist categorical failure and checkpoint. Include injected evaluation-NaN test.
+- metrics currently chooses predictions from float64 NumPy reconstruction of FP32 device logits, while infer also stores MPS FP32 predictions and mismatch counts. Freeze the primary precisely: use actual deterministic FP32 device predictions for primary soft0.7/hard accuracy and decision counts; keep float64 reconstruction as independent numerical audit. If mismatches occur, report them and both counts; don't silently change the implemented predictor. Derangement/CE diagnostic reconstructions can use float64 if clearly labeled. Soft1 can be evaluated directly too. This is a pre-results numerical-definition clarification, not a changed scientific target.

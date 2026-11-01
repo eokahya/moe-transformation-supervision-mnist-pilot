@@ -1,0 +1,16 @@
+Sonraki çalışma için özgünlük kapısı — henüz çalıştırılmış bir deney değildir
+
+Bu metin tamamlanan pilotun kararını veya eşiklerini değiştirmez. Yeni eğitim için olumlu karar verilmedi. Amaç, yalnızca "başka veri kümesinde belki kazanır" gerekçesiyle sonuç aramayı önlemektir.
+
+Özgün ve sınanabilir öngörü sayılması için, hedefli sonraki okuma/deney planında şunların tümü açık olmalı:
+1. Hangi değişken müdahaleyle değişiyor? Örneğin dönüşüm geçmişinin gözlenen girdiden çıkarılabilirliği. Sınıf bilgisinin, veri miktarının ve model bütçesinin nasıl sabit tutulacağı belirtilmeli.
+2. Hangi önceden adlandırılmış karşılaştırmada hangi yönlü fark bekleniyor? Yalnızca "bankanın kazanabileceği bir rejim" bir öngörü değildir. Mevcut U/S/Cwide/B kontrollerinin sonucundan ayrı bir hipotez olmalı.
+3. Hangi güçlü ortak-ağ/faktör-koşullu/kanonikleştirme kontrolü bu öngörüyü sıradan yardımcı-görev, kapasite veya optimizasyon açıklamasından ayırıyor?
+4. Yakın çalışmalarda aynı sonuç, eşdeğer bir kurgu veya bunu zaten açıklayan bir argüman bulunuyor mu? Sadece isimlerin farklı olması özgünlük değildir. Birincil kaynaklar yöntem, varsayım, kontrol ve sonuç düzeyinde karşılaştırılmalı.
+5. Öngörüyü yanlışlayacak gözlem ve vazgeçme kararı okumadan/deneyden önce açık olmalı. Yeni veri rejimine ait etki eşiği, metrik, bütçe ve belirsizlik yöntemi yeni bir protokolde belirlenmeli; bugünkü eşikler sonradan yeniden yorumlanmamalı.
+
+Önceden kontrol edilmiş başlangıç kaynakları docs/literature_checked.txt içindedir: öğrenilmiş kanonikleştirme, olasılıksal simetrizasyon, etiketle gözetilen uzman yönlendirme ve ilgili eşdeğişken MoE çalışmaları. Bu ilk tarama kapsamlı özgünlük ispatı değildir. Tersinir olmayan bozulma önerisi de otomatik olarak özgün sayılmaz; faktör-koşullu paylaşımlı modellerle karşılaştırılması gerekir. Sürekli kanonikleştirme engelleri ile tersinmez bozulmalar aynı problem kabul edilmemeli.
+
+İki çıkış:
+- Ayrıştırılabilir, literatürün açıklamadığı bir öngörü yoksa: mevcut uzman-bankası proje dalını kapat; pilotu araştırma kaydı olarak koru.
+- Somut boşluk ve yanlışlanabilir öngörü varsa: yalnızca tek küçük yeni deney taslağı, güçlü kontrolleri ve önkayıtlı vazgeçme kuralıyla hazırlanır. Bu belge tek başına yeni deneyi başlatmaz.

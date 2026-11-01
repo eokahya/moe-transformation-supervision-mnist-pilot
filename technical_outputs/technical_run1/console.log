@@ -1,0 +1,8 @@
+[overfit] U: pass=True first_det_soft>=0.99 at update 50 final det_soft=1.0000 (31.6s)
+[overfit] S: pass=True first_det_soft>=0.99 at update 30 final det_soft=1.0000 (29.9s)
+[overfit] Cwide: pass=True first_det_soft>=0.99 at update 30 final det_soft=1.0000 (22.6s)
+[overfit] Baux: pass=True first_det_soft>=0.99 at update 30 final det_soft=1.0000 (17.6s)
+[overfit] Bplain: pass=True first_det_soft>=0.99 at update 30 final det_soft=1.0000 (15.2s)
+[overfit] Csmall: pass=True first_det_soft>=0.99 at update 20 final det_soft=1.0000 (20.6s)
+[benchmark] estimated campaign 694s (19% of cap)
+[smoke] ok=True 5.5s

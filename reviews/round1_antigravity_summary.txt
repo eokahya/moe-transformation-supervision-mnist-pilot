@@ -1,0 +1,13 @@
+Observed directly in Antigravity UI, Gemini 4 Argon High, 2026-11-01.
+Coordinator summary; not a verbatim transcript. Full response remains in app conversation f7776c3e-eeff-4d86-b35f-9f926ad3b6e8.
+
+Read both complete sources (969-line TeX, 401-line review). Verdict: sharply narrow, conditional pilot. Abandon irrep/expert-count law/label-budget/sparse-efficiency claims.
+Strong signal: independent CNN MoE C1 88.65 -> 94.90 at equal 182,956 parameters, without auxiliary-to-shared-trunk gradient.
+Prediction: exact invertible C4 canonicalization should match or beat independent experts. Suggested mechanism: router sharpening prevents soft-train/hard-test loss. Wording in first response overstates exclusivity ("only" two winning regimes; "only" expert effect)—requires challenge.
+Pilot: MNIST C4, 3000 train/500 validation/1000 test originals, 15 epochs, batch128, Adam3e-4, grad clip1, 3 paired seeds.
+Arms: parameter-matched single; auxiliary single; learned canonicalizer with same raw-pixel gate and ~82K CNN; task-only MoE; supervised MoE; sharp-task MoE (ST Gumbel or entropy sharpening; not specified uniquely).
+Diagnostics: hard/soft logits/probability mixture; expert x transform loss/accuracy; cyclic wrong-route offsets; true-label route/canonicalization diagnostics.
+Proposed go: +1.5pp over auxiliary and canonicalizer, >=60% soft retention of gain, >=15pp wrong-route effect.
+Proposed stop/reframe: simpler controls within1pp or >70% gain closes with soft/sharp task control.
+Challenges: why split ~82K classification budget into4 experts if orientation is98% identifiable? How exclude ensemble truncation without sharp-task arm?
+Coordinator concerns to raise: arbitrary15pp specialization threshold; ratio instability when gain small; matching parameters != FLOPs; hard-training changes objective; gradient weighting can change experts even without direct auxiliary gradients; 3 seeds cannot demonstrate equivalence.

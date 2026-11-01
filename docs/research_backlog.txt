@@ -1,0 +1,10 @@
+Backlog — conditional future work, NOT part of current pilot
+
+1. If the six-arm pilot supports independent experts, freeze a separate confirmation with five NEW seeds, a clearly specified exposure-aware held-out data plan, and identical decision rules before considering new datasets.
+2. If only hard selection improves, study a paired U-sharp/S-sharp intervention. Straight-through routing also changes the gradient estimator; do not call this a pure test-time sharpness intervention. Preserve both original soft-trained arms.
+3. If canonicalization matches/beats independent experts, keep the empirical conclusion narrow. A useful next question is when factor information should control routing, rather than adding architecture complexity to rescue a desired result.
+4. Candidate controlled intervention: reduce identifiability of augmentation history by randomizing a hidden base pose. Distinguish final pose from transformation history. Under uniform C4 augmentation, the rendered class-data marginal can remain unchanged while history labels become less identifiable. Specify original-level versus presentation-level hidden pose, RNG coupling, and leakage controls before implementing. This is a proposed mechanism study, not a new theorem or observed result.
+5. Noninvertible corruption factors (blur/noise/compression) may motivate experts where inverse canonicalization is unavailable, but they are not transformation groups and require different controls.
+6. Factor-label budgets, Kronecker parameterizations, expert-count laws, irrep sectors, CIFAR and LLM transfers remain deferred. Dataset breadth does not substitute for an identified mechanism or fair resources.
+
+Predictions from actual debate: all three reviewers regard canonicalization as a plausible strong competitor; Fable and Antigravity explicitly predict it will match/beat S. Agreement is not evidence. Preserve these predictions before observing the pilot.

@@ -1,0 +1,78 @@
+{
+  "evaluated_utc": "2026-11-01T08:14:54.973080+00:00",
+  "files": {
+    "seed17_Baux": {
+      "all_finite": true,
+      "sha256": "649bc30d09d323e9786afef71a1b4f0f803aae4b25ccf206d002007db919f034"
+    },
+    "seed17_Bplain": {
+      "all_finite": true,
+      "sha256": "23049ce67c72bc84a9ceb3c9cc7d40c910f09cb54cf1ea9c2cdf1cec6559cbe3"
+    },
+    "seed17_Csmall": {
+      "all_finite": true,
+      "sha256": "fe7b560a1de579ca6e98c8508c5c4590c1f8e888c36793b76dcab9d62bd77850"
+    },
+    "seed17_Cwide": {
+      "all_finite": true,
+      "sha256": "819111d2cd7f0094b0d89c3233d14192ce4c18bf10a7facb027d4bea79218a5b"
+    },
+    "seed17_S": {
+      "all_finite": true,
+      "sha256": "ab1e9ec6bbfcc56bd20df04978fdd55ffef4c112d69bec45308f0cb0fa12fea2"
+    },
+    "seed17_U": {
+      "all_finite": true,
+      "sha256": "6b81354c5f768cd55c4d46b3cb19e8699d5383e3943dcfd2f26fe13ddb7b620b"
+    },
+    "seed29_Baux": {
+      "all_finite": true,
+      "sha256": "409a53f1894b20cfa45e31f6a6801aa618cc3923e653a860c5096217852cafd1"
+    },
+    "seed29_Bplain": {
+      "all_finite": true,
+      "sha256": "6605e879ffc44394cbd5b2e5e95b0801c355b6a4e7cb87ba79bb82738d5e6891"
+    },
+    "seed29_Csmall": {
+      "all_finite": true,
+      "sha256": "df658b93e35c791fb330211d8527dfc7a1d2448c9b6d351d7743f0eec1f92dae"
+    },
+    "seed29_Cwide": {
+      "all_finite": true,
+      "sha256": "a863aa9438ff20884606c4586b63ae240282df1d9148b90678017003aaeaaf9a"
+    },
+    "seed29_S": {
+      "all_finite": true,
+      "sha256": "6d7326f2d0fba7842a4c6c7f5350a42f246c48a4c2ad192667979ab559952dc4"
+    },
+    "seed29_U": {
+      "all_finite": true,
+      "sha256": "cd13e55fba953736ed4d84d7158991f72b4f2f9c3914590eee6742676925c2f2"
+    },
+    "seed43_Baux": {
+      "all_finite": true,
+      "sha256": "0933a3a50bdbbe3538245963140a780f2fea13df3a9ee99f70253f2f86ce0fdd"
+    },
+    "seed43_Bplain": {
+      "all_finite": true,
+      "sha256": "4a39b9274ae10e21ae6c7be9de6179fd65e339f3eef15fcce6f0a5a85629aef2"
+    },
+    "seed43_Csmall": {
+      "all_finite": true,
+      "sha256": "92925e27c3d2e55b11448e7f1912de26bfee7261453d88d4232e9362ec596f33"
+    },
+    "seed43_Cwide": {
+      "all_finite": true,
+      "sha256": "06196fe600d55383f380f364142029e5ffe0ae08bc742a48453b448e246af361"
+    },
+    "seed43_S": {
+      "all_finite": true,
+      "sha256": "92372656e29f2a00e57ab923e1ad42a52ab4683bbd32b4ea2d4274d345aed1c5"
+    },
+    "seed43_U": {
+      "all_finite": true,
+      "sha256": "be7709a0c548847d7d0af9d7eaa6a6082141a35099e0946bf7767ccf5bde2317"
+    }
+  },
+  "n_originals": 2000
+}

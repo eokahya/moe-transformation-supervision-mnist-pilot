@@ -1,0 +1,167 @@
+{
+  "_manifest_sha256": "4be841cf4fd019ece36ecf6ef57f4adf071aa28fc508b22611a88b92f787f014",
+  "config": {
+    "analysis": {
+      "bootstrap_n": 2000,
+      "bootstrap_seed": 20261102,
+      "ci_level": 0.95,
+      "go_min_s_minus_control_pp": 1.0,
+      "go_min_s_minus_envelope_pp": 1.0,
+      "go_min_s_minus_u_pp": 0.5,
+      "mismatch_delta_h_min_pp": 1.0,
+      "mismatch_delta_s_max_pp": 0.25,
+      "no_support_alpha": 0.05,
+      "no_support_ci_upper_below_pp": 1.0,
+      "no_support_n_controls": 3
+    },
+    "data": {
+      "images_path": "/Users/emre/data/MNIST/raw/train-images-idx3-ubyte",
+      "labels_path": "/Users/emre/data/MNIST/raw/train-labels-idx1-ubyte",
+      "n_source": 60000,
+      "n_technical": 32,
+      "norm_mean": 0.1307,
+      "norm_std": 0.3081,
+      "per_class": {
+        "pilot": 200,
+        "train": 300,
+        "val": 100
+      },
+      "rot90_convention": "view_t = torch.rot90(x0, k=t, dims=(-2,-1)); C expert e = h(torch.rot90(x, k=-e))",
+      "split_seed": 20261101,
+      "technical_seed": 9001
+    },
+    "eval": {
+      "batch_size": 12,
+      "latency_batch": 128,
+      "latency_repeats": 5,
+      "latency_warmup": 2,
+      "primary_tau": 0.7,
+      "secondary_tau": 1.0
+    },
+    "mode": "technical_smoke",
+    "protocol_id": "PROTOCOL.txt incl. FINAL PRE-IMPLEMENTATION AMENDMENT 2026-11-01T07:38Z + docs/final_pro_amendment.txt",
+    "runtime": {
+      "device": "mps",
+      "mps_memory_cap_bytes": 4294967296,
+      "num_workers": 0,
+      "torch_threads": 2,
+      "train_wallclock_cap_s": 600.0
+    },
+    "technical": {
+      "cpu_mps_atol": 0.0001,
+      "cpu_mps_rtol": 0.0001,
+      "overfit_eval_every": 10,
+      "overfit_max_updates": 1000,
+      "overfit_target_acc": 0.99,
+      "relabel_tol": 1e-05
+    },
+    "train": {
+      "adam_betas": [
+        0.9,
+        0.999
+      ],
+      "adam_eps": 1e-08,
+      "arm_order_within_seed": [
+        "U",
+        "S",
+        "Cwide",
+        "Baux",
+        "Bplain",
+        "Csmall"
+      ],
+      "balance_w": 0.1,
+      "batch_size": 24,
+      "clip_norm": 1.0,
+      "drop_last": false,
+      "entropy_w": 0.01,
+      "epochs": 2,
+      "gate_ce_w": {
+        "Csmall": 1.0,
+        "Cwide": 1.0,
+        "S": 1.0,
+        "U": 0.0
+      },
+      "gumbel_clamp": [
+        1e-07,
+        0.9999999
+      ],
+      "lr": 0.001,
+      "rot_ce_w": {
+        "Baux": 1.0,
+        "Bplain": 0.0
+      },
+      "seed_major": true,
+      "seeds": [
+        9001
+      ],
+      "tau_end": 0.7,
+      "tau_schedule": "per-epoch linear: tau_e = tau_start + (tau_end - tau_start) * (e - 1) / (epochs - 1)",
+      "tau_start": 1.5,
+      "weight_decay": 0.0
+    }
+  },
+  "config_sha256": "e4da24c1dce4e26af03a26a0eb419476d14be4c1856c71c22e3bb7b9dab7f67f",
+  "contains_scientific_metrics": false,
+  "created_utc": "2026-11-01T07:58:13.468418+00:00",
+  "data_file_sha256": {
+    "images_sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+    "labels_sha256": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+  },
+  "environment": {
+    "machine": "arm64",
+    "matplotlib": "3.11.1",
+    "mps_available": true,
+    "numpy": "2.4.6",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.11.13",
+    "python_executable": "/Users/emre/Documents/Antropic_Mech_Int/.venv-stage1a-mps-py311/bin/python",
+    "torch": "2.6.0"
+  },
+  "files": {
+    "PROTOCOL.txt": "2e98a188876f298178c9aecfb91e21f8b7a4f1f20b61dfef7768f19d8bbe48ed",
+    "docs/final_pro_amendment.txt": "77742e0342a49ca7f257826af282363af1968f5708f648b9f8e37cf6de50c8d8",
+    "docs/implementation_handoff.txt": "df8edc59d61fbcad6a088e07538fc09e79c7fc8724d9a821e7cc8e584ea3d540",
+    "docs/protocol_candidate.txt": "731c98da2dbff3b8a798b16aabb25476eaa9c7815b96a3f93501999cef9d0d37",
+    "mts/__init__.py": "5637711827fd162edb511da874c50e812f993fcb8551fc01212c7716d111a69e",
+    "mts/__main__.py": "e31c3d66b0306dcc8b44b90bfb67a67de540e22700104532cf7482b08dd75cd4",
+    "mts/analysis.py": "15da3eea6d764dcff1040a10d68442bdd43827034051a748e71e177539b09cbb",
+    "mts/campaign.py": "f4d28058cb99213daf8dbb7ee5c5945475dbea709a5ced088583c7e3c6c56cbb",
+    "mts/config.py": "1e3be4a345f5e82c0f6a9318983ed31c7787528df02f16e5f95ee9fc8f3d9ae6",
+    "mts/data.py": "326e89a43b6ac5bd0dec4147bc0a552120bdfb562b36c928f247d58cbd989c09",
+    "mts/freeze.py": "3e9d3d61eca1b27bdb8a77b810815050d1e188701c0a984acfda20948a90f336",
+    "mts/infer.py": "54d95e001a70e37dfc1e7500594daad5d62e637a9fc35d9907b0c777bd5c6c07",
+    "mts/metrics.py": "0d5381eeb4b837070ea83f6aa5477d6f22195ece37b6b4f79dffbe0be5c413d7",
+    "mts/models.py": "95a4078f54cb9be9dbbfe5518123564006255090b4a63798ef38b263f94bfaea",
+    "mts/rng.py": "8c2e0e776c87e80ea6aa8148cd9e71b5d36b9b6d12fc74b3df83a17aca9329d8",
+    "mts/technical.py": "366e6f237cdd309c0a1b6ae6fd4c7997bffdea54d24c7e758fb40a27acc0c21d",
+    "mts/train.py": "8251c30d6344bc6f229b9dab04c46c3b5e2a0be668e51825da24a864072b00ec",
+    "tests/helpers.py": "58e3af01d597d658ef3a192a35ec249460fccecfb4305b79d393eaa04921d470",
+    "tests/test_data.py": "47e79f01ca05c7cf012dfa6d2c33861eca73dc8eeecf1d786267883bcf68eabd",
+    "tests/test_freeze_campaign.py": "e14ca456ac967d420ee42b371ee0c0f9b6e49ca5bcc0db5ed038e9340b300f51",
+    "tests/test_metrics.py": "d4e76c2a74cfd898b09d0604dc5640b2e65fbfa4775992352e96fe12183c343e",
+    "tests/test_mps.py": "364b43f52726ffbdafb1e150d435a583b6b533e45255c17c2689fb1adedf6b84",
+    "tests/test_rng_models.py": "c5242c5105d13218d559ba518a249d4f671eb78ac0a07b243d4921d9701ac6ae",
+    "tests/test_training.py": "4378cedfe698b6fe316a7ddc0b8a89c8932802fa9c50574e01a2f42ecd0d425c"
+  },
+  "freeze_version": 1,
+  "mode": "technical_smoke",
+  "output_dir": "/Users/emre/Documents/Antropic_Mech_Int/moe_transform_supervision/technical_outputs/technical_run1/smoke/run",
+  "project_root": "/Users/emre/Documents/Antropic_Mech_Int/moe_transform_supervision",
+  "role_counts": {
+    "pilot": 8,
+    "train": 16,
+    "val": 8
+  },
+  "split_counts": {
+    "pilot": 2000,
+    "technical": 32,
+    "train": 3000,
+    "val": 1000
+  },
+  "split_sha256": {
+    "pilot": "6aca8028942c97889786b234c708377712b4338831434974db4d7c7921592127",
+    "technical": "63c2d0e4ef0c4124fd1eeecfc073159cf17d17d2d314e9bd405080887f0c5d71",
+    "train": "484ed57def7ac29525217870845b4996ea70da41ad9cdac869ecf58088a64bf6",
+    "val": "5b257ced6d1f2db33da14ebc5bc4518d1e1c78fad51bd181b18ae5398776af34"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arm": "Bplain",
+  "experts_executed_per_input": 1,
+  "final_checkpoint_sha256": "f55bd5777f9f9d2a93875489a63acd5b968fdf9177a101163fdac681530d4211",
+  "finished_utc": "2026-11-01T08:00:21.804728+00:00",
+  "init_hashes": {
+    "class_head": "f7110b558bac6e1c0b513c67da5c56b5af173c78ecdeed40eb2d27cf51e49d77",
+    "full": "e808751eca289b0e7c886e52137a8950a7b87ecd85dc299fbf407d3e1c5b2948",
+    "hidden": "1a061143c095225f948758f73d15b2c84a1468edd9e79a0e77831bf93528dbbb",
+    "trunk": "bc8bcf0de155432413628f4b8691357c618c6507c7e33a262c1b1d27dc850e83"
+  },
+  "latency": {
+    "batch": 128,
+    "device": "mps",
+    "execution": "single network",
+    "experts_executed_per_input": 1,
+    "mean_ms": 2.13444153778255,
+    "median_ms": 1.6986250411719084,
+    "p90_ms": 3.132041310891509,
+    "repeats": 5,
+    "warmup": 2
+  },
+  "seed": 9001,
+  "started_utc": "2026-11-01T08:00:21.485904+00:00",
+  "status": "COMPLETE",
+  "summary": {
+    "arm": "Bplain",
+    "batch_size": 24,
+    "epochs": 2,
+    "final_state_sha256": "734741ead427c6b67a543cce0a7e98032b6e73e298cb0b4e712afe68bf1320ae",
+    "initial_state_sha256": "e808751eca289b0e7c886e52137a8950a7b87ecd85dc299fbf407d3e1c5b2948",
+    "max_rss_bytes": 1209434112,
+    "n_train_originals": 16,
+    "n_train_views": 64,
+    "peak_sampled_memory": {
+      "mps_current_allocated_bytes": 14980096,
+      "mps_driver_allocated_bytes": 84164608
+    },
+    "schedule": {
+      "gumbel_sha256": "0ffe438ff0b8b787dd7ebb590fdbf146c94285a8d6e917a45a82c44fb9db60dc",
+      "order_sha256": "4fe50fd20a09fa334759cb3340e9f5dea960e90d8a98a2c123cf6d5785fb26f1"
+    },
+    "seed": 9001,
+    "steps": 6,
+    "train_seconds": 0.2587527499999851
+  },
+  "total_params": 181658
+}

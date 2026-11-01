@@ -1,0 +1,82 @@
+test_valid_and_invalid_headers (test_data.TestIdx.test_valid_and_invalid_headers) ... ok
+test_pilot_requires_token (test_data.TestPilotGuard.test_pilot_requires_token) ... ok
+test_token_issuer_restricted (test_data.TestPilotGuard.test_token_issuer_restricted) ... ok
+test_original_id_disjointness_and_coverage (test_data.TestRealSplit.test_original_id_disjointness_and_coverage) ... ok
+test_source_counts (test_data.TestRealSplit.test_source_counts) ... ok
+test_split_deterministic (test_data.TestRealSplit.test_split_deterministic) ... ok
+test_stratified_counts (test_data.TestRealSplit.test_stratified_counts) ... ok
+test_c4_group_inverse_and_composition (test_data.TestRot90.test_c4_group_inverse_and_composition) ... ok
+test_normalisation_constants (test_data.TestRot90.test_normalisation_constants) ... ok
+test_rot90_pixel_convention (test_data.TestRot90.test_rot90_pixel_convention) ... ok
+test_views_after_split_are_exact (test_data.TestRot90.test_views_after_split_are_exact) ... ok
+test_cap_interrupt_is_incomplete_and_never_reaches_pilot (test_freeze_campaign.TestCampaignPhases.test_cap_interrupt_is_incomplete_and_never_reaches_pilot) ... ok
+test_checkpoint_tamper_blocks_pilot (test_freeze_campaign.TestCampaignPhases.test_checkpoint_tamper_blocks_pilot) ... ok
+test_full_campaign_pilot_once_and_guards (test_freeze_campaign.TestCampaignPhases.test_full_campaign_pilot_once_and_guards) ... ok
+test_clean_verification (test_freeze_campaign.TestFreeze.test_clean_verification) ... ok
+test_config_tamper_rejected (test_freeze_campaign.TestFreeze.test_config_tamper_rejected) ... ok
+test_extra_and_missing_rejected (test_freeze_campaign.TestFreeze.test_extra_and_missing_rejected) ... ok
+test_mutated_code_rejected (test_freeze_campaign.TestFreeze.test_mutated_code_rejected) ... ok
+test_mutated_protocol_rejected (test_freeze_campaign.TestFreeze.test_mutated_protocol_rejected) ... ok
+test_pycache_ignored (test_freeze_campaign.TestFreeze.test_pycache_ignored) ... ok
+test_refuses_overwrite_and_existing_output (test_freeze_campaign.TestFreeze.test_refuses_overwrite_and_existing_output) ... ok
+test_fraction_units (test_metrics.TestAccuracyUnits.test_fraction_units) ... ok
+test_cluster_level_standard_error (test_metrics.TestBootstrap.test_cluster_level_standard_error) ... ok
+test_envelope_uses_per_seed_max (test_metrics.TestBootstrap.test_envelope_uses_per_seed_max) ... ok
+test_identical_arms_give_zero_and_pairing_cancels_shared_noise (test_metrics.TestBootstrap.test_identical_arms_give_zero_and_pairing_cancels_shared_noise) ... ok
+test_vectorised_equals_naive_reference (test_metrics.TestBootstrap.test_vectorised_equals_naive_reference) ... ok
+test_recovers_permutation_and_matches_brute_force (test_metrics.TestChannelMapping.test_recovers_permutation_and_matches_brute_force) ... ok
+test_tie_break_lexicographic (test_metrics.TestChannelMapping.test_tie_break_lexicographic) ... ok
+test_envelope_can_block_go (test_metrics.TestDecision.test_envelope_can_block_go) ... ok
+test_go (test_metrics.TestDecision.test_go) ... ok
+test_invalid_takes_precedence (test_metrics.TestDecision.test_invalid_takes_precedence) ... ok
+test_mismatch_flag (test_metrics.TestDecision.test_mismatch_flag) ... ok
+test_no_support (test_metrics.TestDecision.test_no_support) ... ok
+test_no_support_uses_bonferroni_not_unadjusted_95 (test_metrics.TestDecision.test_no_support_uses_bonferroni_not_unadjusted_95) ... ok
+test_one_negative_seed_blocks_go (test_metrics.TestDecision.test_one_negative_seed_blocks_go) ... ok
+test_one_sided_upper_percentile_from_bootstrap (test_metrics.TestDecision.test_one_sided_upper_percentile_from_bootstrap) ... ok
+test_su_ci_must_exclude_zero (test_metrics.TestDecision.test_su_ci_must_exclude_zero) ... ok
+test_derangements (test_metrics.TestMixtures.test_derangements) ... ok
+test_expert_transform_matrix_and_true_route (test_metrics.TestMixtures.test_expert_transform_matrix_and_true_route) ... ok
+test_soft_and_hard_against_loops (test_metrics.TestMixtures.test_soft_and_hard_against_loops) ... ok
+test_forward_agreement_within_predeclared_tolerance (test_mps.TestMPS.test_forward_agreement_within_predeclared_tolerance) ... ok
+test_one_training_step_loss_and_gradient_agree (test_mps.TestMPS.test_one_training_step_loss_and_gradient_agree) ... ok
+test_rot90_exact_on_mps (test_mps.TestMPS.test_rot90_exact_on_mps) ... ok
+test_construction_order_irrelevant (test_rng_models.TestModels.test_construction_order_irrelevant) ... ok
+test_init_bounds (test_rng_models.TestModels.test_init_bounds) ... ok
+test_joint_channel_expert_relabel_invariance (test_rng_models.TestModels.test_joint_channel_expert_relabel_invariance) ... ok
+test_pairing (test_rng_models.TestModels.test_pairing) ... ok
+test_parameter_counts (test_rng_models.TestModels.test_parameter_counts) ... ok
+test_tied_expert_is_inverse_rotated_shared_classifier (test_rng_models.TestModels.test_tied_expert_is_inverse_rotated_shared_classifier) ... ok
+test_bounded_gumbel_extremes (test_rng_models.TestStreams.test_bounded_gumbel_extremes) ... ok
+test_build_does_not_consume_global_rng (test_rng_models.TestStreams.test_build_does_not_consume_global_rng) ... ok
+test_schedules_identity_and_independence_from_global_rng (test_rng_models.TestStreams.test_schedules_identity_and_independence_from_global_rng) ... ok
+test_stream_seeds_distinct_and_stable (test_rng_models.TestStreams.test_stream_seeds_distinct_and_stable) ... ok
+test_lambda_one_changes_gate_gradients_but_not_raw_expert_gradients (test_training.TestCounterfactualControl.test_lambda_one_changes_gate_gradients_but_not_raw_expert_gradients)
+Gate CE has no direct expert gradient: pre-clipping expert grads are identical for lambda 0 and 1. ... ok
+test_u_equals_s_with_lambda_zero (test_training.TestCounterfactualControl.test_u_equals_s_with_lambda_zero) ... ok
+test_u_equals_s_with_lambda_zero_on_mps (test_training.TestCounterfactualControl.test_u_equals_s_with_lambda_zero_on_mps) ... ok
+test_eval_batch_size_invariance_and_hand_count (test_training.TestEvalWeighting.test_eval_batch_size_invariance_and_hand_count) ... ok
+test_schedule_built_on_cpu_and_finite (test_training.TestGumbelOnCpu.test_schedule_built_on_cpu_and_finite) ... ok
+test_analytic_gradient_wrt_expert_logits (test_training.TestLossesAndGradients.test_analytic_gradient_wrt_expert_logits) ... ok
+test_baux_rotation_loss_reaches_shared_trunk_only_in_baux (test_training.TestLossesAndGradients.test_baux_rotation_loss_reaches_shared_trunk_only_in_baux) ... ok
+test_gradient_flow_and_gate_ce_has_no_expert_gradient (test_training.TestLossesAndGradients.test_gradient_flow_and_gate_ce_has_no_expert_gradient) ... ok
+test_manual_mixture_and_loss_reference (test_training.TestLossesAndGradients.test_manual_mixture_and_loss_reference) ... ok
+test_tau_schedule (test_training.TestLossesAndGradients.test_tau_schedule) ... ok
+test_u_objective_ignores_transform_labels (test_training.TestLossesAndGradients.test_u_objective_ignores_transform_labels) ... ok
+test_finite_raw_logits_that_overflow_are_rejected_before_prediction (test_training.TestNonFinite.test_finite_raw_logits_that_overflow_are_rejected_before_prediction)
+Raw FP32 logits are finite, but scaling by 1/0.7 or the mixture reduction overflows. ... ok
+test_first_checkpoint_never_overwritten (test_training.TestNonFinite.test_first_checkpoint_never_overwritten) ... ok
+test_grad_injection (test_training.TestNonFinite.test_grad_injection) ... ok
+test_input_injection_writes_complete_checkpoint_and_raises (test_training.TestNonFinite.test_input_injection_writes_complete_checkpoint_and_raises) ... ok
+test_intermediate_feature_injection_detected_before_backward (test_training.TestNonFinite.test_intermediate_feature_injection_detected_before_backward) ... ok
+test_nonfinite_eval_is_rejected_before_prediction (test_training.TestNonFinite.test_nonfinite_eval_is_rejected_before_prediction) ... ok
+test_nonfinite_validation_diagnostic_writes_checkpoint (test_training.TestNonFinite.test_nonfinite_validation_diagnostic_writes_checkpoint) ... ok
+test_param_injection_names_first_bad_forward_tensor (test_training.TestNonFinite.test_param_injection_names_first_bad_forward_tensor) ... ok
+test_in_run_deadline_saves_interrupt_checkpoint (test_training.TestTrainLoop.test_in_run_deadline_saves_interrupt_checkpoint) ... ok
+test_sample_weighted_epoch_losses_with_unequal_last_batch (test_training.TestTrainLoop.test_sample_weighted_epoch_losses_with_unequal_last_batch)
+lr=0 keeps weights fixed, so the logged epoch mean can be replayed by hand: batches 3,3,2. ... ok
+
+----------------------------------------------------------------------
+Ran 74 tests in 10.324s
+
+OK

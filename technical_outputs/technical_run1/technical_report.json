@@ -1,0 +1,3566 @@
+{
+  "runtime": {
+    "device": "mps",
+    "torch_threads": 2,
+    "interop_threads": 2,
+    "num_workers": 0,
+    "mps_memory_fraction": 0.16025636714984115,
+    "mps_recommended_max_bytes": 26800603136
+  },
+  "torch": "2.6.0",
+  "started": "2026-11-01 10:55:27",
+  "data_audit": {
+    "file_sha256": {
+      "images_sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+      "labels_sha256": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+    },
+    "split_sha256": {
+      "pilot": "6aca8028942c97889786b234c708377712b4338831434974db4d7c7921592127",
+      "technical": "63c2d0e4ef0c4124fd1eeecfc073159cf17d17d2d314e9bd405080887f0c5d71",
+      "train": "484ed57def7ac29525217870845b4996ea70da41ad9cdac869ecf58088a64bf6",
+      "val": "5b257ced6d1f2db33da14ebc5bc4518d1e1c78fad51bd181b18ae5398776af34"
+    },
+    "counts": {
+      "train": 3000,
+      "val": 1000,
+      "pilot": 2000,
+      "technical": 32
+    },
+    "per_class": {
+      "train": [
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+      ],
+      "val": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "pilot": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "technical": [
+        5,
+        4,
+        3,
+        2,
+        4,
+        2,
+        3,
+        4,
+        3,
+        2
+      ]
+    },
+    "pairwise_disjoint": true,
+    "ok": true
+  },
+  "param_counts": {
+    "U": {
+      "computed": 182956,
+      "expected": 182956,
+      "rel_to_S": 0.0
+    },
+    "S": {
+      "computed": 182956,
+      "expected": 182956,
+      "rel_to_S": 0.0
+    },
+    "Cwide": {
+      "computed": 183177,
+      "expected": 183177,
+      "rel_to_S": 0.0012079407070553216
+    },
+    "Baux": {
+      "computed": 182110,
+      "expected": 182110,
+      "rel_to_S": -0.004624062616148117
+    },
+    "Bplain": {
+      "computed": 181658,
+      "expected": 181658,
+      "rel_to_S": -0.007094601980804138
+    },
+    "Csmall": {
+      "computed": 121486,
+      "expected": 121486,
+      "rel_to_S": -0.3359824220031046
+    }
+  },
+  "cpu_mps_init": {
+    "U": {
+      "gate_logits": {
+        "max_abs_diff": 1.7881393432617188e-07,
+        "max_abs_value": 0.5541699528694153,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 6.258487701416016e-07,
+        "max_abs_value": 0.6281843781471252,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 2.384185791015625e-07,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    },
+    "S": {
+      "gate_logits": {
+        "max_abs_diff": 1.7881393432617188e-07,
+        "max_abs_value": 0.5541699528694153,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 6.258487701416016e-07,
+        "max_abs_value": 0.6281843781471252,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 2.384185791015625e-07,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    },
+    "Cwide": {
+      "gate_logits": {
+        "max_abs_diff": 1.7881393432617188e-07,
+        "max_abs_value": 0.5541699528694153,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 2.086162567138672e-07,
+        "max_abs_value": 0.2575220763683319,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 9.685754776000977e-08,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    },
+    "Baux": {
+      "class_logits": {
+        "max_abs_diff": 1.5273690223693848e-07,
+        "max_abs_value": 0.19447427988052368,
+        "within_tol": true
+      },
+      "rot_logits": {
+        "max_abs_diff": 1.695007085800171e-07,
+        "max_abs_value": 0.30171358585357666,
+        "within_tol": true
+      },
+      "ok": true
+    },
+    "Bplain": {
+      "class_logits": {
+        "max_abs_diff": 1.5273690223693848e-07,
+        "max_abs_value": 0.19447427988052368,
+        "within_tol": true
+      },
+      "ok": true
+    },
+    "Csmall": {
+      "gate_logits": {
+        "max_abs_diff": 1.7881393432617188e-07,
+        "max_abs_value": 0.5541699528694153,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 6.258487701416016e-07,
+        "max_abs_value": 0.5973657369613647,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 2.086162567138672e-07,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    }
+  },
+  "overfit": {
+    "U": {
+      "arm": "U",
+      "seed": 9001,
+      "updates": 1000,
+      "seconds": 31.618267207872123,
+      "first_update_det_soft07_ge_target": 50,
+      "first_update_stochastic_train_ge_target": 36,
+      "final_det_soft07": 1.0,
+      "final_det_hard": 1.0,
+      "final_stochastic_train_acc": 1.0,
+      "pass": true,
+      "metric_note": "det_soft07: deterministic softmax(gate/0.7) logit mixture on all 128 training views, eval mode; stochastic: Gumbel training-mixture accuracy of that update's batch",
+      "curve": [
+        {
+          "update": 10,
+          "det_soft07": 0.765625,
+          "det_hard": 0.5859375
+        },
+        {
+          "update": 20,
+          "det_soft07": 0.8984375,
+          "det_hard": 0.875
+        },
+        {
+          "update": 30,
+          "det_soft07": 0.96875,
+          "det_hard": 0.9296875
+        },
+        {
+          "update": 40,
+          "det_soft07": 0.984375,
+          "det_hard": 0.96875
+        },
+        {
+          "update": 50,
+          "det_soft07": 1.0,
+          "det_hard": 0.9765625
+        },
+        {
+          "update": 60,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 70,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 80,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 90,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 100,
+          "det_soft07": 1.0,
+          "det_hard": 0.9921875
+        },
+        {
+          "update": 110,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 120,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 130,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 140,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 150,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 160,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 170,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 180,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 190,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 200,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 210,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 220,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 230,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 240,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 250,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 260,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 270,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 280,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 290,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 300,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 310,
+          "det_soft07": 1.0,
+          "det_hard": 0.9921875
+        },
+        {
+          "update": 320,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 330,
+          "det_soft07": 1.0,
+          "det_hard": 0.9921875
+        },
+        {
+          "update": 340,
+          "det_soft07": 1.0,
+          "det_hard": 0.9921875
+        },
+        {
+          "update": 350,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 360,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 370,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 380,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 390,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 400,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 410,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 420,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 430,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 440,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 450,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 460,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 470,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 480,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 490,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 500,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 510,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 520,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 530,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 540,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 550,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 560,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 570,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 580,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 590,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 600,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 610,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 620,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 630,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 640,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 650,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 660,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 670,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 680,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 690,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 700,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 710,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 720,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 730,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 740,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 750,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 760,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 770,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 780,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 790,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 800,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 810,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 820,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 830,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 840,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 850,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 860,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 870,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 880,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 890,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 900,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 910,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 920,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 930,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 940,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 950,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 960,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 970,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 980,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 990,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 1000,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        }
+      ]
+    },
+    "S": {
+      "arm": "S",
+      "seed": 9001,
+      "updates": 1000,
+      "seconds": 29.877549917204306,
+      "first_update_det_soft07_ge_target": 30,
+      "first_update_stochastic_train_ge_target": 26,
+      "final_det_soft07": 1.0,
+      "final_det_hard": 1.0,
+      "final_stochastic_train_acc": 1.0,
+      "pass": true,
+      "metric_note": "det_soft07: deterministic softmax(gate/0.7) logit mixture on all 128 training views, eval mode; stochastic: Gumbel training-mixture accuracy of that update's batch",
+      "curve": [
+        {
+          "update": 10,
+          "det_soft07": 0.7109375,
+          "det_hard": 0.703125
+        },
+        {
+          "update": 20,
+          "det_soft07": 0.9609375,
+          "det_hard": 0.9609375
+        },
+        {
+          "update": 30,
+          "det_soft07": 0.9921875,
+          "det_hard": 0.9921875
+        },
+        {
+          "update": 40,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 50,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 60,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 70,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 80,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 90,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 100,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 110,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 120,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 130,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 140,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 150,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 160,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 170,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 180,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 190,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 200,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 210,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 220,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 230,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 240,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 250,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 260,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 270,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 280,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 290,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 300,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 310,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 320,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 330,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 340,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 350,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 360,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 370,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 380,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 390,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 400,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 410,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 420,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 430,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 440,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 450,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 460,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 470,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 480,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 490,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 500,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 510,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 520,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 530,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 540,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 550,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 560,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 570,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 580,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 590,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 600,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 610,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 620,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 630,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 640,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 650,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 660,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 670,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 680,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 690,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 700,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 710,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 720,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 730,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 740,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 750,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 760,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 770,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 780,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 790,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 800,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 810,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 820,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 830,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 840,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 850,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 860,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 870,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 880,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 890,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 900,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 910,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 920,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 930,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 940,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 950,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 960,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 970,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 980,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 990,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 1000,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        }
+      ]
+    },
+    "Cwide": {
+      "arm": "Cwide",
+      "seed": 9001,
+      "updates": 1000,
+      "seconds": 22.61676187487319,
+      "first_update_det_soft07_ge_target": 30,
+      "first_update_stochastic_train_ge_target": 26,
+      "final_det_soft07": 1.0,
+      "final_det_hard": 1.0,
+      "final_stochastic_train_acc": 1.0,
+      "pass": true,
+      "metric_note": "det_soft07: deterministic softmax(gate/0.7) logit mixture on all 128 training views, eval mode; stochastic: Gumbel training-mixture accuracy of that update's batch",
+      "curve": [
+        {
+          "update": 10,
+          "det_soft07": 0.7109375,
+          "det_hard": 0.703125
+        },
+        {
+          "update": 20,
+          "det_soft07": 0.90625,
+          "det_hard": 0.90625
+        },
+        {
+          "update": 30,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 40,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 50,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 60,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 70,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 80,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 90,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 100,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 110,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 120,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 130,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 140,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 150,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 160,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 170,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 180,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 190,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 200,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 210,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 220,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 230,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 240,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 250,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 260,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 270,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 280,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 290,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 300,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 310,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 320,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 330,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 340,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 350,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 360,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 370,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 380,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 390,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 400,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 410,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 420,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 430,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 440,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 450,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 460,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 470,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 480,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 490,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 500,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 510,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 520,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 530,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 540,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 550,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 560,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 570,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 580,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 590,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 600,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 610,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 620,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 630,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 640,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 650,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 660,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 670,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 680,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 690,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 700,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 710,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 720,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 730,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 740,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 750,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 760,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 770,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 780,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 790,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 800,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 810,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 820,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 830,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 840,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 850,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 860,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 870,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 880,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 890,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 900,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 910,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 920,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 930,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 940,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 950,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 960,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 970,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 980,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 990,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 1000,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        }
+      ]
+    },
+    "Baux": {
+      "arm": "Baux",
+      "seed": 9001,
+      "updates": 1000,
+      "seconds": 17.61499333404936,
+      "first_update_det_soft07_ge_target": 30,
+      "first_update_stochastic_train_ge_target": 31,
+      "final_det_soft07": 1.0,
+      "final_det_hard": 1.0,
+      "final_stochastic_train_acc": 1.0,
+      "pass": true,
+      "metric_note": "det_soft07: deterministic softmax(gate/0.7) logit mixture on all 128 training views, eval mode; stochastic: Gumbel training-mixture accuracy of that update's batch",
+      "curve": [
+        {
+          "update": 10,
+          "det_soft07": 0.6484375,
+          "det_hard": 0.6484375
+        },
+        {
+          "update": 20,
+          "det_soft07": 0.8359375,
+          "det_hard": 0.8359375
+        },
+        {
+          "update": 30,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 40,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 50,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 60,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 70,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 80,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 90,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 100,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 110,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 120,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 130,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 140,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 150,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 160,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 170,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 180,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 190,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 200,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 210,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 220,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 230,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 240,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 250,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 260,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 270,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 280,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 290,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 300,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 310,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 320,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 330,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 340,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 350,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 360,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 370,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 380,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 390,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 400,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 410,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 420,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 430,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 440,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 450,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 460,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 470,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 480,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 490,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 500,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 510,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 520,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 530,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 540,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 550,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 560,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 570,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 580,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 590,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 600,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 610,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 620,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 630,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 640,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 650,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 660,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 670,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 680,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 690,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 700,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 710,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 720,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 730,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 740,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 750,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 760,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 770,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 780,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 790,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 800,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 810,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 820,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 830,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 840,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 850,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 860,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 870,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 880,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 890,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 900,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 910,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 920,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 930,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 940,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 950,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 960,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 970,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 980,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 990,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 1000,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        }
+      ]
+    },
+    "Bplain": {
+      "arm": "Bplain",
+      "seed": 9001,
+      "updates": 1000,
+      "seconds": 15.155720791080967,
+      "first_update_det_soft07_ge_target": 30,
+      "first_update_stochastic_train_ge_target": 26,
+      "final_det_soft07": 1.0,
+      "final_det_hard": 1.0,
+      "final_stochastic_train_acc": 1.0,
+      "pass": true,
+      "metric_note": "det_soft07: deterministic softmax(gate/0.7) logit mixture on all 128 training views, eval mode; stochastic: Gumbel training-mixture accuracy of that update's batch",
+      "curve": [
+        {
+          "update": 10,
+          "det_soft07": 0.7421875,
+          "det_hard": 0.7421875
+        },
+        {
+          "update": 20,
+          "det_soft07": 0.8671875,
+          "det_hard": 0.8671875
+        },
+        {
+          "update": 30,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 40,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 50,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 60,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 70,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 80,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 90,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 100,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 110,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 120,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 130,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 140,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 150,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 160,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 170,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 180,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 190,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 200,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 210,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 220,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 230,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 240,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 250,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 260,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 270,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 280,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 290,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 300,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 310,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 320,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 330,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 340,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 350,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 360,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 370,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 380,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 390,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 400,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 410,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 420,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 430,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 440,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 450,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 460,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 470,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 480,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 490,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 500,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 510,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 520,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 530,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 540,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 550,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 560,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 570,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 580,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 590,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 600,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 610,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 620,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 630,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 640,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 650,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 660,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 670,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 680,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 690,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 700,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 710,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 720,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 730,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 740,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 750,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 760,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 770,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 780,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 790,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 800,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 810,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 820,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 830,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 840,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 850,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 860,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 870,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 880,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 890,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 900,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 910,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 920,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 930,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 940,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 950,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 960,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 970,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 980,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 990,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 1000,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        }
+      ]
+    },
+    "Csmall": {
+      "arm": "Csmall",
+      "seed": 9001,
+      "updates": 1000,
+      "seconds": 20.62307733297348,
+      "first_update_det_soft07_ge_target": 20,
+      "first_update_stochastic_train_ge_target": 20,
+      "final_det_soft07": 1.0,
+      "final_det_hard": 1.0,
+      "final_stochastic_train_acc": 1.0,
+      "pass": true,
+      "metric_note": "det_soft07: deterministic softmax(gate/0.7) logit mixture on all 128 training views, eval mode; stochastic: Gumbel training-mixture accuracy of that update's batch",
+      "curve": [
+        {
+          "update": 10,
+          "det_soft07": 0.84375,
+          "det_hard": 0.8359375
+        },
+        {
+          "update": 20,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 30,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 40,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 50,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 60,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 70,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 80,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 90,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 100,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 110,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 120,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 130,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 140,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 150,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 160,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 170,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 180,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 190,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 200,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 210,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 220,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 230,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 240,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 250,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 260,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 270,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 280,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 290,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 300,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 310,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 320,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 330,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 340,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 350,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 360,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 370,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 380,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 390,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 400,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 410,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 420,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 430,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 440,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 450,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 460,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 470,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 480,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 490,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 500,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 510,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 520,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 530,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 540,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 550,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 560,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 570,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 580,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 590,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 600,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 610,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 620,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 630,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 640,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 650,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 660,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 670,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 680,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 690,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 700,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 710,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 720,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 730,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 740,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 750,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 760,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 770,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 780,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 790,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 800,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 810,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 820,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 830,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 840,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 850,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 860,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 870,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 880,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 890,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 900,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 910,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 920,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 930,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 940,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 950,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 960,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 970,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 980,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 990,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        },
+        {
+          "update": 1000,
+          "det_soft07": 1.0,
+          "det_hard": 1.0
+        }
+      ]
+    }
+  },
+  "cpu_mps_trained": {
+    "U": {
+      "gate_logits": {
+        "max_abs_diff": 5.7220458984375e-06,
+        "max_abs_value": 29.552391052246094,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 3.814697265625e-05,
+        "max_abs_value": 56.50822448730469,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 3.814697265625e-05,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    },
+    "S": {
+      "gate_logits": {
+        "max_abs_diff": 7.62939453125e-06,
+        "max_abs_value": 24.742462158203125,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 3.24249267578125e-05,
+        "max_abs_value": 36.02997589111328,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 1.9073486328125e-05,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    },
+    "Cwide": {
+      "gate_logits": {
+        "max_abs_diff": 5.7220458984375e-06,
+        "max_abs_value": 24.75003433227539,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 1.71661376953125e-05,
+        "max_abs_value": 38.63888931274414,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 1.430511474609375e-05,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    },
+    "Baux": {
+      "class_logits": {
+        "max_abs_diff": 2.09808349609375e-05,
+        "max_abs_value": 48.372127532958984,
+        "within_tol": true
+      },
+      "rot_logits": {
+        "max_abs_diff": 1.621246337890625e-05,
+        "max_abs_value": 39.97630310058594,
+        "within_tol": true
+      },
+      "ok": true
+    },
+    "Bplain": {
+      "class_logits": {
+        "max_abs_diff": 1.52587890625e-05,
+        "max_abs_value": 47.98162078857422,
+        "within_tol": true
+      },
+      "ok": true
+    },
+    "Csmall": {
+      "gate_logits": {
+        "max_abs_diff": 5.7220458984375e-06,
+        "max_abs_value": 25.906211853027344,
+        "within_tol": true
+      },
+      "expert_logits": {
+        "max_abs_diff": 1.9073486328125e-05,
+        "max_abs_value": 26.253555297851562,
+        "within_tol": true
+      },
+      "soft07_logits": {
+        "max_abs_diff": 1.52587890625e-05,
+        "within_tol": true
+      },
+      "soft07_argmax_agree": 1.0,
+      "ok": true
+    }
+  },
+  "benchmark": {
+    "data": "technical originals replicated to 3000 train / 1000 val (timing only, not scientific)",
+    "per_arm": {
+      "U": {
+        "epoch1_s": 3.792439542012289,
+        "epoch2_s": 2.586945707909763,
+        "steps_per_epoch": 94,
+        "ms_per_step_epoch2_incl_val": 27.520699020316627,
+        "post_run_overhead_s": 0.20673125004395843,
+        "estimated_run_s": 53.15113924234174,
+        "latency": {
+          "batch": 128,
+          "warmup": 10,
+          "repeats": 50,
+          "median_ms": 1.6670001205056906,
+          "mean_ms": 1.9457717193290591,
+          "p90_ms": 2.6321661425754432,
+          "device": "mps",
+          "execution": "dense: all experts executed for hard and soft outputs",
+          "experts_executed_per_input": 4
+        },
+        "peak_sampled_memory": {
+          "mps_current_allocated_bytes": 84832000,
+          "mps_driver_allocated_bytes": 1166131200
+        },
+        "max_rss_bytes": 1101856768
+      },
+      "S": {
+        "epoch1_s": 2.628705499926582,
+        "epoch2_s": 2.554121042136103,
+        "steps_per_epoch": 94,
+        "ms_per_step_epoch2_incl_val": 27.171500448256413,
+        "post_run_overhead_s": 0.2054051668383181,
+        "estimated_run_s": 51.362410467350855,
+        "latency": {
+          "batch": 128,
+          "warmup": 10,
+          "repeats": 50,
+          "median_ms": 1.6876454465091228,
+          "mean_ms": 1.9480499671772122,
+          "p90_ms": 2.736987266689539,
+          "device": "mps",
+          "execution": "dense: all experts executed for hard and soft outputs",
+          "experts_executed_per_input": 4
+        },
+        "peak_sampled_memory": {
+          "mps_current_allocated_bytes": 72300800,
+          "mps_driver_allocated_bytes": 1132593152
+        },
+        "max_rss_bytes": 1105985536
+      },
+      "Cwide": {
+        "epoch1_s": 2.351394125027582,
+        "epoch2_s": 1.8457221668213606,
+        "steps_per_epoch": 94,
+        "ms_per_step_epoch2_incl_val": 19.63534220022724,
+        "post_run_overhead_s": 0.185387333156541,
+        "estimated_run_s": 37.605502627789974,
+        "latency": {
+          "batch": 128,
+          "warmup": 10,
+          "repeats": 50,
+          "median_ms": 1.5609164256602526,
+          "mean_ms": 1.8429815582931042,
+          "p90_ms": 2.5013871956616645,
+          "device": "mps",
+          "execution": "dense: all experts executed for hard and soft outputs",
+          "experts_executed_per_input": 4
+        },
+        "peak_sampled_memory": {
+          "mps_current_allocated_bytes": 81552128,
+          "mps_driver_allocated_bytes": 1157873664
+        },
+        "max_rss_bytes": 1158447104
+      },
+      "Baux": {
+        "epoch1_s": 1.5719421249814332,
+        "epoch2_s": 1.464966124854982,
+        "steps_per_epoch": 94,
+        "ms_per_step_epoch2_incl_val": 15.584746009095552,
+        "post_run_overhead_s": 0.10054824990220368,
+        "estimated_run_s": 29.506846747128293,
+        "latency": {
+          "batch": 128,
+          "warmup": 10,
+          "repeats": 50,
+          "median_ms": 0.7241456769406796,
+          "mean_ms": 0.9746966883540154,
+          "p90_ms": 1.64391219150275,
+          "device": "mps",
+          "execution": "single network",
+          "experts_executed_per_input": 1
+        },
+        "peak_sampled_memory": {
+          "mps_current_allocated_bytes": 68286208,
+          "mps_driver_allocated_bytes": 1157873664
+        },
+        "max_rss_bytes": 1182810112
+      },
+      "Bplain": {
+        "epoch1_s": 1.264666415983811,
+        "epoch2_s": 1.2178448340855539,
+        "steps_per_epoch": 94,
+        "ms_per_step_epoch2_incl_val": 12.955796107293127,
+        "post_run_overhead_s": 0.103204624960199,
+        "estimated_run_s": 24.506922888569534,
+        "latency": {
+          "batch": 128,
+          "warmup": 10,
+          "repeats": 50,
+          "median_ms": 0.8616455597802997,
+          "mean_ms": 1.0749132838100195,
+          "p90_ms": 1.8466374371200802,
+          "device": "mps",
+          "execution": "single network",
+          "experts_executed_per_input": 1
+        },
+        "peak_sampled_memory": {
+          "mps_current_allocated_bytes": 72856064,
+          "mps_driver_allocated_bytes": 1166262272
+        },
+        "max_rss_bytes": 1183793152
+      },
+      "Csmall": {
+        "epoch1_s": 1.719468167051673,
+        "epoch2_s": 1.7605683330912143,
+        "steps_per_epoch": 94,
+        "ms_per_step_epoch2_incl_val": 18.729450352034196,
+        "post_run_overhead_s": 0.1754321251064539,
+        "estimated_run_s": 35.3456986208912,
+        "latency": {
+          "batch": 128,
+          "warmup": 10,
+          "repeats": 50,
+          "median_ms": 1.595916342921555,
+          "mean_ms": 1.825246699154377,
+          "p90_ms": 2.7715334203094244,
+          "device": "mps",
+          "execution": "dense: all experts executed for hard and soft outputs",
+          "experts_executed_per_input": 4
+        },
+        "peak_sampled_memory": {
+          "mps_current_allocated_bytes": 92482048,
+          "mps_driver_allocated_bytes": 1166262272
+        },
+        "max_rss_bytes": 1188413440
+      }
+    },
+    "estimated_seed_s": 231.4785205940716,
+    "estimated_campaign_s": 694.4355617822148,
+    "cap_s": 3600.0,
+    "fraction_of_cap": 0.19289876716172633
+  },
+  "smoke": {
+    "phase_guard_before_training": "blocked: no campaign status; training has not run",
+    "campaign_seconds": 5.548683250090107,
+    "run_status": {
+      "seed9001_Baux": "COMPLETE",
+      "seed9001_Bplain": "COMPLETE",
+      "seed9001_Csmall": "COMPLETE",
+      "seed9001_Cwide": "COMPLETE",
+      "seed9001_S": "COMPLETE",
+      "seed9001_U": "COMPLETE"
+    },
+    "pilot_evaluated": true,
+    "phase_guard_second_pilot_eval": "blocked: pilot set already evaluated once; refusing re-evaluation",
+    "decision": "NOT_APPLICABLE_TECHNICAL_SMOKE",
+    "ok": true
+  },
+  "finished": "2026-11-01 10:58:19"
+}

@@ -1,0 +1,30 @@
+{
+  "evaluated_utc": "2026-11-01T08:00:22.441220+00:00",
+  "files": {
+    "seed9001_Baux": {
+      "all_finite": true,
+      "sha256": "cd5c61b7021ac53babf994df944fcf08e901d09846020338edabe7d7ab4cf8be"
+    },
+    "seed9001_Bplain": {
+      "all_finite": true,
+      "sha256": "3d2750f6bfc61d76e7f71a8a0fed3abffc6bd7327085db4411c9e03a18cdbab2"
+    },
+    "seed9001_Csmall": {
+      "all_finite": true,
+      "sha256": "19456e484abc2f908f73354d1614bf8d6801907c998df51173a9c4b7bb6398c2"
+    },
+    "seed9001_Cwide": {
+      "all_finite": true,
+      "sha256": "68326514f05090012272e7c6161aac90b216ba461a98029a4db396c7457a4161"
+    },
+    "seed9001_S": {
+      "all_finite": true,
+      "sha256": "e0de161af8c7c24c3c9b8e3dc8a2ce18b5ff68498e83848371751087615d7d65"
+    },
+    "seed9001_U": {
+      "all_finite": true,
+      "sha256": "73efa9a80b553e5f8540bfcb88f2a5bbc41dbf8fcc45da225628940d2a2526a4"
+    }
+  },
+  "n_originals": 8
+}

@@ -1,0 +1,40 @@
+Coordinator verification — 2026-11-01
+
+Implementation provenance
+Python modules and tests were authored by the actual Claude Desktop Code session using Opus 5.5 High. The coordinator reviewed source files and requested pre-freeze corrections; no scientific hyperparameters or decision thresholds were chosen from evaluation results.
+
+Technical verification
+74 unittest tests passed in 10.324 seconds; real MPS tests ran, none skipped. All six arms reached >=99% deterministic soft training accuracy within 20-50 updates on the disjoint 32-original technical set. CPU/MPS comparisons passed at initialisation and after overfit. The final code passed the complete smoke pipeline. The benchmark preceded the last local finite-check/report edits, disclosed in IMPLEMENTATION_REPORT.md; training computation and recipe did not change.
+
+Scientific execution
+Frozen manifest: freeze/FREEZE_MANIFEST.json. Config hash prefix: 48086baae38a79cc.
+Started: 2026-11-01T08:02:38.806929Z.
+All training completed: 2026-11-01T08:14:52.265614Z.
+18/18 runs COMPLETE, fixed final epoch 20, no failed or omitted runs.
+733.4364 seconds for the complete training path, below the 3600-second limit.
+One MPS process, 2 CPU threads, no worker processes, approximately 4 GiB MPS allocator cap.
+Maximum process RSS: 1,435,484,160 bytes.
+Pilot evaluation ran only after all final checkpoints completed; all outputs finite.
+The official test files were not used in this pilot. This is not a claim that historical project work never used the official test.
+
+Independent coordinator checks
+Verified the frozen code/config/protocol files after execution.
+Verified all 18 final checkpoint hashes and all 18 saved pilot NPZ hashes.
+Verified common, aligned, unique 2,000 original IDs and 200 originals per class.
+Verified each prediction array contains four views per original.
+Verified U/S initial-state hashes and order/noise schedules match for each seed.
+Recounted correctness directly from saved FP32 predictions and labels; all 18 accuracies exactly match the analysis report.
+Float64 logit reconstruction gives zero prediction mismatches for soft0.7, soft1.0 and hard across every run.
+Viewed the generated primary-accuracy, contrasts and expert-by-transform figures; labels are readable.
+Machine-readable checks: results/scientific_v1/coordinator_integrity_audit.json.
+
+Interpretation boundaries
+The predeclared rule returns NO_SUPPORT_FOR_BANK because Cwide beats S in all three seed points and the adjusted upper bound is below +1 pp. This does not reject transformation supervision: S-U is +4.4917 pp under the fixed recipe.
+The conditional original-cluster intervals do not estimate uncertainty across the population of training seeds. Three fitted models and one MNIST C4 split are an exploratory pilot.
+U is a valid same-recipe intervention control, not a claim of best-tuned unsupervised MoE performance. U's routing is imbalanced: seed29 has nearly unused channel1. This limits broad interpretations of the S-U gain; it does not invalidate the preregistered counterfactual.
+Global norm clipping can couple the auxiliary gate loss to expert updates. Its contribution was not separately measured.
+A positive derangement cost does not establish transformation semantics or independent-expert necessity: U also has a large cost, and tied C controls have large costs.
+The expert-by-transform plot averages RAW expert/channel indices across seeds. For U those channel identities are arbitrary across seeds; that averaged image must not be used alone to infer absence of orientation structure. Per-run matrices and the validation-fitted U channel maps are stored in metrics.json.
+The smaller tied model is an unmatched structural/cost control. Its close point accuracy is not an equivalence result.
+Latency measures dense expert execution; neither sparse inference nor efficiency has been established.
+No code or frozen threshold was altered after viewing scientific outcomes. Post-results model reviews and investment recommendations are stored separately.

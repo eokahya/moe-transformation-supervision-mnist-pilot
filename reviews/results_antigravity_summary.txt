@@ -1,0 +1,20 @@
+Antigravity Gemini 4 Argon High — actual post-results review and cross-examination
+Coordinator summary, not verbatim.
+Original design session: f7776c3e-eeff-4d86-b35f-9f926ad3b6e8 (Yeni Proje Başlangıcı).
+Results session: 56f00ca8-6e49-4ae1-b9a7-e82045cec0ec (M2 Max Pilot Sonuçları Değerlendirmesi).
+The original session's file-read step did not progress after a one-time read grant. It was stopped; its follow-up send also stalled. A fresh session in the same app and with the same UI-confirmed Gemini 4 Argon High model received the complete evidence packet, prior positions explicitly as supplied context, and a no-tools instruction. This fresh review completed (UI: thought for 51s). It was a real model review, not a substitute agent.
+
+Initial post-results position
+Confirms the frozen NO_SUPPORT_FOR_BANK arithmetic and advises no new seeds/HPO on the current MNIST C4 bank claim. Supports a literature gate before any new factor-regime experiment. Recognizes that the bank did not beat the parameter-matched canonicalization control and that wrong-routing costs also occur in U and tied controls.
+Its first answer nevertheless overstated causality, generality and efficiency. The coordinator relayed the actual Pro and corrected Fable positions and challenged these statements. The second reply (UI: thought for 18s) explicitly corrected them:
+- One fixed MNIST C4 recipe does not prove bank unnecessary for every invertible group.
+- Better routing balance and higher S accuracy are jointly observed; balance is a mechanism hypothesis, not an isolated causal explanation.
+- S/Cwide versus Baux is a comparison across architectures and does not isolate one mechanism from the auxiliary signal.
+- Cwide/Csmall execute four transformed inputs densely. There is no single-forward or sparse-compute finding. Csmall has fewer parameters but equivalence to S is not established.
+- Zero final top-1 usage does not establish that an expert never trained or received no soft-mixture gradient.
+- Identical clipping settings do not imply identical effects across architectures.
+- Three seed directions satisfy the investment rule, not a population-of-seeds certainty claim.
+
+Final defended position
+The corrections do not change the prespecified NO_SUPPORT result. No extra seed/HPO investment in this regime today; first determine whether the literature leaves a novel, testable prediction concerning factor-history identifiability. Otherwise close this project branch.
+Explicitly states it did not independently inspect code, tests or raw data; the review is based on the supplied measurements. Local integrity and count verification was done separately by the coordinator.

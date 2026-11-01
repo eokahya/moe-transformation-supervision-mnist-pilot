@@ -1,0 +1,52 @@
+PROTOCOL CANDIDATE v0 — NOT FROZEN, NO SCIENTIFIC TRAINING YET
+2026-11-01. Coordinator synthesis following independent and cross-examined Fable Extra, Antigravity Gemini4 Argon High, ChatGPT Pro reviews.
+
+Question: Does transformation-supervised independent-expert routing improve prediction beyond the same MoE without factor supervision and strong models using the same factor information?
+Scope: MNIST C4; full factor labels; independent CNN experts. No irrep/expert-count law, label-efficiency, sparse execution, or publication-readiness claim. This is a fixed-recipe exploratory pilot, not optimized benchmarking or an exact replication of legacy results.
+
+DATA
+Use read-only /Users/emre/data/MNIST/raw/train-images-idx3-ubyte and train-labels-idx1-ubyte, validate IDX magic/count/shape and hash inputs. Do not open official t10k files.
+A single fixed stratified original-ID split:3000 training (300/class),1000 validation (100/class),2000 pilot-evaluation (200/class), split seed20261101. Apply all4 exact rot90 transformations AFTER splitting. Keep source labels, including6/9 convention.
+Separate32-original technical development set from unused official-training IDs, not any scientific split. Technical seed9001 is excluded from scientific seeds17,29,43. Technical data are for correctness/memorization/runtime only, not recipe selection.
+Normalize float32 [0,1] using legacy constants0.1307,0.3081. No other augmentations.
+
+SIX ARMS
+U: raw-pixel784->128ReLU->4 gate(100996), four independentCNNs:Conv3x3pad1 1->16,ReLU,pool2,Conv3x3pad1 16->32,ReLU,pool2,flatten1568->10 (20490 each); total182956.
+S: exact same architecture, initial weights, order and Gumbel noise as U; add gateCE(t) coefficient1.
+C-wide: same gate, shared transformed classifier h:the16/32CNN trunk,flatten1568->49ReLU->10. Expert-e logits h(rot90(x,-e)). Total183177. S-equivalent stochasticsoftlogit training and gateCE1. NOT true-canonical pretraining. Learned canonicalization/tied transformed comparator, not exact reproduction of Kaba2023.
+B-aux: same16/32CNN trunk,flatten1568->112ReLU, classhead10 and rotationhead4, CE(y)+CE(t). Total182110.
+B-plain: identical trunk/hidden112/classhead as B-aux; no rotationhead/auxloss. Total181658. Pair shared initial parameters with B-aux.
+C-small: same gate and shared20,490-parameter h (no hidden bottleneck), transformed as C-wide. Total121486; structural/cost diagnostic, explicitly NOT total-parameter matched.
+Check all computed parameter counts. Matched arms within5% of S. Do not equate parameter matching with FLOPs/latency matching.
+
+TRAIN
+3 seeds17,29,43;20 fixed epochs;batch128 incl finalbatch;Adam lr1e-3;FP32;clipnorm1(error on nonfinite);no warm start,no earlystop,no HPO. U/S/C use Gumbelsoftlogit mixture;temperature linear1.5->0.7;balance MSE(mean softmax(z),uniform)*0.1;positive per-example entropy*0.01;S/C gateCE1,U0.
+CPU generator bounded uniform->Gumbel noise, transferred toMPS; no F.gumbel_softmax MPS exponential sampling. Safe clamp1e-7..1-1e-7 inFP32 with test of extremes.
+Separate init/data-order/Gumbel streams;same appropriate streams across arms, same exact U/S initialstate. No globalRNG consumption can change laterarms. Record hashes of initial state and order/noise schedule.
+One active training process,torch CPUthreads2,num_workers0,MPSdevice, cap total scientific train wallclock60min. Benchmark technical data first. If cap exceeded save INTERRUPTED/incomplete,do not silently reduceepochs or select completed favorablearms.
+
+PHASES
+1. Opus5.5High writes code/tests/documents only;unit tests and technical smoke/benchmark/overfit allowed.
+2. Coordinator audits meaningful checks; freeze exact protocol/config/code/input/split hashes BEFORE scientific training.
+3. Train all18 runs without pilot-evaluation access; validation metrics allowed as diagnostics only, no selection.
+4. Only after allfinalcheckpoints complete, evaluate fixed pilotset once for prespecified metrics. Preserve per-original/transformation predictions and expert/gatelogits. No silent overwrite/resume changes.
+5. Analyze allseeds,conditions,failures and return actual results to all3 reviewers.
+
+METRICS
+Primary: sampleweighted accuracy of deterministic softlogit mixture with q=softmax(z/0.7). B usesclasshead. Hardtop1 secondary. Every metric has units pp vsfraction explicitly.
+Primary contrasts S-U,S-Cwide,S-Baux,S-Bplain. Csmall secondary. Report mean,3 seedvalues, paired differences,10k paired original-ID clusterbootstrap CI conditional on3 fittedseedruns (resample originals withall4views andsameindices acrossarms/seeds). Do not treat seeds or views as independent bootstrap observations. No significance/equivalence or population-of-seeds claim.
+Per-transform accuracy,gateaccuracy,hard/soft usage,expert-by-transform CE/accuracy matrix. True-label route diagnostic for S/C (not upperbound). U anglematching fit onvalidationonly via24permutations, appliedunchanged to pilot.
+All9 derangements of4experts withgatefixed, hard andsoft accuracydrops; plusjoint channel+expert relabel invariance technical test. Positivewrong-routecost describes dependence,not necessity orgrouprepresentation. No arbitrary10/15pp threshold,relativeindex orretentionratio gate.
+Delta_h andDelta_s report separately;flag MISMATCH_CONSISTENT if meanDelta_h>=1pp andDelta_s<=0.25pp;notcausalproof.
+Record totalparams, actualexpertsexecuted, trainwalltime, epochhistory, synchronizedMPS inference latency withsamebatch,warmups/repeats. Hardoutput maystilldenseexecute;clearlylabel. No efficiencyclaim.
+
+PREDECLARED DECISION (subject to final reviewer correction before freeze)
+Any incompletecampaign orfailedrequiredcondition=>INVALID_OR_INCOMPLETE,notordinaryaccuracy,noGO.
+GO_CONFIRMATORY iff mean(Ssoft-Usoft)>=0.5pp, conditional95%CI lower(S-U)>0, and foreachmatchedstrongcontrol Cwide/Baux/Bplain mean(Ssoft-control)>=1pp andall3paired differences>0. Pilotinvestmentruleonly.
+NO_SUPPORT_FOR_BANK iff at leastoneprespecifiedmatchedcontrol has accuracy>=S inall3seeds andconditional95%CIupper(S-control)<1pp. Thisdoesnotproveequivalence,norrefutegeneralMoE.
+Otherwise INCONCLUSIVE. Csmallwinning issecondarymechanisticevidence,notprimarythresholdselection. No thresholdchanges afterresults.
+If GO later consider5NEWseeds onreservedofficialtestunderanewfrozenconfirmatoryprotocol;do notautomaticallyexecuteinthispilot.
+
+REQUIRED TECHNICAL CHECKS
+Exact C4inverse/composition;source-ID disjointness andcoverage;handcomputed unequal-lastbatchweightedaccuracy;modelcounts;U/Sinit/order/noisepairing;independent init/modelnotallidentical;manualmix reference andgradient flow;auxloss hasno directexpertgradient;permutationinvariance<=1e-5;CPU/MPSforwardagreementwithinpredeclaredtolerance;finitecheckinjection writesfailurecheckpointincloptimizer/RNG/IDs thenraises;toy clusterbootstrap pairing;freeze mutationrejection;scientificphase blocks pilotaccess beforealltrainingcomplete.
+32original/128view overfit eacharm >=99%softtrainingaccuracywithin1000updates;reportactualsteps,stochasticvsdeterministicmetric;iffailsdiagnosetechnicalproblembeforerecipefreeze,notabandonbadscientificseed.

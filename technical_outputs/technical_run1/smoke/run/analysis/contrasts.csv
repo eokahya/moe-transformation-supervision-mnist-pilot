@@ -1,0 +1,12 @@
+metric,contrast,mean_pp,seed9001_pp,ci_low_pp,ci_high_pp
+soft07,S-U,0.0,0.0,0.0,0.0
+soft07,S-Cwide,0.0,0.0,0.0,0.0
+soft07,S-Baux,0.0,0.0,0.0,0.0
+soft07,S-Bplain,0.0,0.0,0.0,0.0
+soft07,S-Csmall,0.0,0.0,0.0,0.0
+hard,S-U,3.125,3.125,0.0,9.375
+hard,S-Cwide,3.125,3.125,0.0,9.375
+hard,S-Baux,3.125,3.125,0.0,9.375
+hard,S-Bplain,3.125,3.125,0.0,9.375
+hard,S-Csmall,3.125,3.125,0.0,9.375
+soft07,"S-max(Cwide,Baux,Bplain)",0.0,0.0,0.0,0.0

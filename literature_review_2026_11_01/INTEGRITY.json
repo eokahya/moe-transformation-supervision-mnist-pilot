@@ -1,0 +1,42 @@
+{
+  "verified_at_utc": "2026-11-01T09:25:51.894317+00:00",
+  "scope": "Documentation integrity audit only; no tests or experiments executed by this check.",
+  "frozen_file_count": 24,
+  "all_frozen_files_match": true,
+  "frozen_file_checks": {
+    "PROTOCOL.txt": true,
+    "docs/final_pro_amendment.txt": true,
+    "docs/implementation_handoff.txt": true,
+    "docs/protocol_candidate.txt": true,
+    "mts/__init__.py": true,
+    "mts/__main__.py": true,
+    "mts/analysis.py": true,
+    "mts/campaign.py": true,
+    "mts/config.py": true,
+    "mts/data.py": true,
+    "mts/freeze.py": true,
+    "mts/infer.py": true,
+    "mts/metrics.py": true,
+    "mts/models.py": true,
+    "mts/rng.py": true,
+    "mts/technical.py": true,
+    "mts/train.py": true,
+    "tests/helpers.py": true,
+    "tests/test_data.py": true,
+    "tests/test_freeze_campaign.py": true,
+    "tests/test_metrics.py": true,
+    "tests/test_mps.py": true,
+    "tests/test_rng_models.py": true,
+    "tests/test_training.py": true
+  },
+  "results_directories": [
+    "scientific_v1"
+  ],
+  "review_document_sha256": {
+    "ANALYTIC_CHECKS.txt": "e1f3f783ce6a40504e90d193c141622ed57d8f5a3f6f100393b4c5e46e1fe22d",
+    "CANDIDATES_TR.txt": "c4e608511859d427d5d29df0d0f2837aa65dcb2fc0fc520f147f76bebc43d0d5",
+    "DEBATE_RECORD.txt": "79eb800c44ff2022e3da8e25e57fd0eeb2d3270942d9322bad6a460c1b0b8cb1",
+    "KARAR_TR.txt": "30b1528be767d5389dfd381bc1c7ffa66f1eb411ce37c3451d6636c17f3d9382",
+    "SOURCE_LEDGER.txt": "ec693ab145efd8f0c4fb1565bc72bf5c32d6a7d23587580c46f1d63c5ef75ae7"
+  }
+}

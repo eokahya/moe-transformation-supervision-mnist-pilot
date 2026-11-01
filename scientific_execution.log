@@ -1,0 +1,2 @@
+{'seed17_Baux': 'COMPLETE', 'seed17_Bplain': 'COMPLETE', 'seed17_Csmall': 'COMPLETE', 'seed17_Cwide': 'COMPLETE', 'seed17_S': 'COMPLETE', 'seed17_U': 'COMPLETE', 'seed29_Baux': 'COMPLETE', 'seed29_Bplain': 'COMPLETE', 'seed29_Csmall': 'COMPLETE', 'seed29_Cwide': 'COMPLETE', 'seed29_S': 'COMPLETE', 'seed29_U': 'COMPLETE', 'seed43_Baux': 'COMPLETE', 'seed43_Bplain': 'COMPLETE', 'seed43_Csmall': 'COMPLETE', 'seed43_Cwide': 'COMPLETE', 'seed43_S': 'COMPLETE', 'seed43_U': 'COMPLETE'}
+training_complete=True pilot_evaluated=True
