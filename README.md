@@ -2,6 +2,10 @@
 
 [Türkçe açıklama: README_TR.md](README_TR.md)
 
+**[Try the interactive guide](https://eokahya.github.io/projects/rotation-experts/)** · Turn a digit, compare four specialists with a shared reader and predict the result.
+
+The guide draws on [Jacobs et al. (1991) on local experts](https://www.cs.toronto.edu/~hinton/absps/jjnh91.pdf), [Cohen & Welling (2016) on equivariance](https://proceedings.mlr.press/v48/cohenc16.html), [Shazeer et al. (2017) on sparse routing](https://arxiv.org/abs/1701.06538) and [Kaba et al. (2023) on canonicalization](https://proceedings.mlr.press/v202/kaba23a.html).
+
 This repository holds the code, tests, frozen protocol and real results of a small, pre-registered experiment. It asked whether a "bank" of independent expert networks, each routed by a gate that is told which rotation was applied to the input, beats strong simpler alternatives on rotated MNIST digits.
 
 ## Bottom line

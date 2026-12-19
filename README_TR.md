@@ -2,6 +2,10 @@
 
 [English README](README.md)
 
+**[Etkileşimli rehberi deneyin](https://eokahya.github.io/tr/projeler/donus-uzmanlari/)** · Bir rakamı döndürün, dört uzmanı tek bir ortak okuyucuyla karşılaştırın ve sonucu tahmin edin.
+
+Rehberdeki fikirlerin kaynakları arasında [Jacobs ve ark. (1991), yerel uzmanlar](https://www.cs.toronto.edu/~hinton/absps/jjnh91.pdf), [Cohen ve Welling (2016), eşdeğişkenlik](https://proceedings.mlr.press/v48/cohenc16.html), [Shazeer ve ark. (2017), seyrek yönlendirme](https://arxiv.org/abs/1701.06538) ve [Kaba ve ark. (2023), standart konuma getirme](https://proceedings.mlr.press/v202/kaba23a.html) yer alıyor.
+
 Bu depo, küçük ve önceden kayda geçirilmiş bir deneyin kodunu, testlerini, dondurulmuş protokolünü ve gerçek sonuçlarını içerir. Deneyin sorusu şuydu: Girdiye hangi dönüşün uygulandığı söylenerek eğitilen bir yönlendiricinin (gate) beslediği bağımsız uzman ağlardan oluşan bir "banka", döndürülmüş MNIST rakamlarında güçlü ve daha basit alternatifleri geçer mi?
 
 ## Kısaca sonuç
